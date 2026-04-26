@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Legal Clause Comparator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* ── Theme tokens ─────────────────────────────────────────── */
+    :root {
+      --bg:          #f8f8f7;
+      --surface:     #ffffff;
+      --surface-2:   #f3f3f1;
+      --border:      #e5e5e3;
+      --border-dash: #d4d4d0;
+      --text:        #1a1a18;
+      --text-muted:  #737370;
+      --text-faint:  #a3a39e;
+      --btn-bg:      #1a1a18;
+      --btn-text:    #ffffff;
+      --btn-hover:   #333330;
+      --btn-dis:     #d4d4d0;
+      --spinner:     #a3a39e;
+      --err-bg:      #fef2f2;
+      --err-border:  #fecaca;
+      --err-text:    #991b1b;
+    }
+    [data-theme="dark"] {
+      --bg:          #111110;
+      --surface:     #1c1c1a;
+      --surface-2:   #252523;
+      --border:      #2e2e2b;
+      --border-dash: #3a3a36;
+      --text:        #e8e8e4;
+      --text-muted:  #8a8a84;
+      --text-faint:  #5a5a55;
+      --btn-bg:      #e8e8e4;
+      --btn-text:    #111110;
+      --btn-hover:   #c8c8c4;
+      --btn-dis:     #2e2e2b;
+      --spinner:     #5a5a55;
+      --err-bg:      #2a1515;
+      --err-border:  #5a2020;
+      --err-text:    #fca5a5;
+    }
+
+    /* ── Base ─────────────────────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body, button, input { font-family: 'Instrument Sans', sans-serif !important; }
+    body { background: var(--bg); color: var(--text); min-height: 100vh; transition: background 0.2s, color 0.2s; }
+
+    /* ── Layout helpers ───────────────────────────────────────── */
+    .surface   { background: var(--surface); }
+    .surface-2 { background: var(--surface-2); }
+    .border-t-theme  { border-top: 1px solid var(--border); }
+    .border-b-theme  { border-bottom: 1px solid var(--border); }
+    .border-theme    { border: 1px solid var(--border); }
+    .text-main   { color: var(--text); }
+    .text-muted  { color: var(--text-muted); }
+    .text-faint  { color: var(--text-faint); }
+
+    /* ── Upload card ──────────────────────────────────────────── */
+    .upload-card {
+      background: var(--surface);
+      border: 2px dashed var(--border-dash);
+      border-radius: 14px;
+      padding: 1.5rem;
+      cursor: pointer;
+      transition: border-color 0.15s;
+      display: block;
+    }
+    .upload-card:hover { border-color: var(--text-muted); }
+    .upload-icon {
+      width: 36px; height: 36px;
+      background: var(--surface-2);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-faint);
+      flex-shrink: 0;
+      transition: background 0.15s;
+    }
+    .upload-card:hover .upload-icon { background: var(--border); }
+
+    /* ── Primary button ───────────────────────────────────────── */
+    .btn-primary {
+      background: var(--btn-bg);
+      color: var(--btn-text);
+      border: none;
+      border-radius: 8px;
+      padding: 0.6rem 2rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: background 0.15s;
+    }
+    .btn-primary:hover:not(:disabled) { background: var(--btn-hover); }
+    .btn-primary:disabled { background: var(--btn-dis); color: var(--text-faint); cursor: not-allowed; }
+
+    /* ── Theme toggle button ──────────────────────────────────── */
+    .theme-btn {
+      width: 34px; height: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.15s, color 0.15s;
+    }
+    .theme-btn:hover { background: var(--surface-2); color: var(--text); }
+    .icon-sun  { display: none; }
+    .icon-moon { display: block; }
+    [data-theme="dark"] .icon-sun  { display: block; }
+    [data-theme="dark"] .icon-moon { display: none; }
+
+    /* ── Stat card ────────────────────────────────────────────── */
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    /* ── Filter pills ─────────────────────────────────────────── */
+    .filter-pill {
+      padding: 0.3rem 1rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text-muted);
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+    .filter-pill:hover { border-color: var(--text-muted); color: var(--text); }
+    .filter-pill.active-all           { background: var(--btn-bg); color: var(--btn-text); border-color: var(--btn-bg); }
+    .filter-pill.active-entailment    { background: #16a34a; color: #fff; border-color: #16a34a; }
+    .filter-pill.active-contradiction { background: #dc2626; color: #fff; border-color: #dc2626; }
+    .filter-pill.active-neutral       { background: #ca8a04; color: #fff; border-color: #ca8a04; }
+
+    /* ── Match card ───────────────────────────────────────────── */
+    .match-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+    }
+    .match-card[data-label="entailment"]    { border-left-color: #22c55e; }
+    .match-card[data-label="contradiction"] { border-left-color: #ef4444; }
+    .match-card[data-label="neutral"]       { border-left-color: #eab308; }
+    .match-card.hidden-card { display: none; }
+
+    .match-header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0.65rem 1.25rem;
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+    }
+    .match-divider { border-bottom: 1px solid var(--border); }
+    .clauses-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .clause-pane { padding: 1rem 1.25rem; }
+    .clause-pane + .clause-pane { border-left: 1px solid var(--border); }
+
+    /* ── NLI badge ────────────────────────────────────────────── */
+    .badge {
+      font-size: 0.7rem; font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .badge-entailment    { background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+    .badge-contradiction { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+    .badge-neutral       { background: #fefce8; color: #854d0e; border: 1px solid #fef08a; }
+    [data-theme="dark"] .badge-entailment    { background: #052e16; color: #86efac; border-color: #166534; }
+    [data-theme="dark"] .badge-contradiction { background: #2d0a0a; color: #fca5a5; border-color: #991b1b; }
+    [data-theme="dark"] .badge-neutral       { background: #1c1500; color: #fde047; border-color: #854d0e; }
+
+    /* ── Spinner ──────────────────────────────────────────────── */
+    .spinner { animation: spin 0.75s linear infinite; color: var(--spinner); }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── Responsive ───────────────────────────────────────────── */
+    @media (max-width: 600px) {
+      .clauses-grid { grid-template-columns: 1fr; }
+      .clause-pane + .clause-pane { border-left: none; border-top: 1px solid var(--border); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="surface border-b-theme">
+    <div style="max-width:56rem; margin:0 auto; padding:1.1rem 1.5rem; display:flex; align-items:center; justify-content:space-between;">
+      <div>
+        <h1 style="font-size:1rem; font-weight:700; letter-spacing:-0.01em;" class="text-main">Legal Clause Comparator</h1>
+        <p style="font-size:0.75rem; margin-top:0.15rem;" class="text-faint">Upload two clause files to find and classify matching pairs</p>
+      </div>
+      <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle theme">
+        <!-- Sun (shown in dark mode) -->
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+        </svg>
+        <!-- Moon (shown in light mode) -->
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main style="max-width:56rem; margin:0 auto; padding:2.5rem 1.5rem;">
+
+    <!-- Upload row -->
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:1rem; margin-bottom:0.75rem;">
+
+      <label for="docA" class="upload-card">
+        <p style="font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.75rem;" class="text-faint">Document A</p>
+        <div style="display:flex; align-items:center; gap:0.75rem;">
+          <div class="upload-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <span id="nameA" style="font-size:0.8rem;" class="text-faint">Choose .txt file</span>
+        </div>
+        <input type="file" id="docA" accept=".txt" style="display:none;" onchange="showName('docA','nameA')" />
+      </label>
+
+      <label for="docB" class="upload-card">
+        <p style="font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.75rem;" class="text-faint">Document B</p>
+        <div style="display:flex; align-items:center; gap:0.75rem;">
+          <div class="upload-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/>
+            </svg>
+          </div>
+          <span id="nameB" style="font-size:0.8rem;" class="text-faint">Choose .txt file</span>
+        </div>
+        <input type="file" id="docB" accept=".txt" style="display:none;" onchange="showName('docB','nameB')" />
+      </label>
+
+    </div>
+
+    <p style="font-size:0.72rem; text-align:center; margin-bottom:1.75rem;" class="text-faint">One clause per line in each file</p>
+
+    <!-- Compare button -->
+    <div style="display:flex; justify-content:center; margin-bottom:2rem;">
+      <button id="compareBtn" class="btn-primary" onclick="compare()">Compare</button>
+    </div>
+
+    <!-- Spinner -->
+    <div id="spinner" style="display:none; flex-direction:column; align-items:center; gap:0.75rem; margin-bottom:2rem;">
+      <svg class="spinner" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-opacity="0.25"/>
+        <path d="M4 12a8 8 0 018-8" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <p style="font-size:0.8rem;" class="text-faint">Classifying clauses with Logistic Regression</p>
+    </div>
+
+    <!-- Error -->
+    <div id="errorBox" style="display:none; border-radius:10px; padding:0.85rem 1.25rem; margin-bottom:2rem; text-align:center; font-size:0.8rem; background:var(--err-bg); border:1px solid var(--err-border); color:var(--err-text);"></div>
+
+    <!-- Stats -->
+    <div id="stats" style="display:none; grid-template-columns:repeat(6,1fr); gap:0.75rem; margin-bottom:2rem;">
+      <div class="stat-card">
+        <div id="statA" style="font-size:1.5rem; font-weight:700;" class="text-main">—</div>
+        <div style="font-size:0.65rem; margin-top:0.25rem;" class="text-faint">Doc A</div>
+      </div>
+      <div class="stat-card">
+        <div id="statB" style="font-size:1.5rem; font-weight:700;" class="text-main">—</div>
+        <div style="font-size:0.65rem; margin-top:0.25rem;" class="text-faint">Doc B</div>
+      </div>
+      <div class="stat-card">
+        <div id="statM" style="font-size:1.5rem; font-weight:700;" class="text-main">—</div>
+        <div style="font-size:0.65rem; margin-top:0.25rem;" class="text-faint">Matched</div>
+      </div>
+      <div class="stat-card">
+        <div id="statE" style="font-size:1.5rem; font-weight:700; color:#16a34a;">—</div>
+        <div style="font-size:0.65rem; margin-top:0.25rem;" class="text-faint">Entailment</div>
+      </div>
+      <div class="stat-card">
+        <div id="statC" style="font-size:1.5rem; font-weight:700; color:#dc2626;">—</div>
+        <div style="font-size:0.65rem; margin-top:0.25rem;" class="text-faint">Contradiction</div>
+      </div>
+      <div class="stat-card">
+        <div id="statN" style="font-size:1.5rem; font-weight:700; color:#ca8a04;">—</div>
+        <div style="font-size:0.65rem; margin-top:0.25rem;" class="text-faint">Neutral</div>
+      </div>
+    </div>
+
+    <!-- Filter bar -->
+    <div id="filterBar" style="display:none; flex-wrap:wrap; justify-content:center; gap:0.5rem; margin-bottom:1.5rem;">
+      <button class="filter-pill" data-filter="all"          onclick="filter('all')">All</button>
+      <button class="filter-pill" data-filter="entailment"   onclick="filter('entailment')">Entailment</button>
+      <button class="filter-pill" data-filter="contradiction" onclick="filter('contradiction')">Contradiction</button>
+      <button class="filter-pill" data-filter="neutral"      onclick="filter('neutral')">Neutral</button>
+    </div>
+
+    <!-- Results -->
+    <div id="results"></div>
+
+  </main>
+
+  <script>
+    // ── Theme ──────────────────────────────────────────────────
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme') || 'light';
+    root.setAttribute('data-theme', saved);
+
+    function toggleTheme() {
+      const next = root.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    }
+
+    // ── Helpers ────────────────────────────────────────────────
+    function showName(inputId, labelId) {
+      const f  = document.getElementById(inputId).files[0];
+      const el = document.getElementById(labelId);
+      if (f) {
+        el.textContent = f.name;
+        el.style.color = 'var(--text)';
+        el.style.fontWeight = '500';
+      } else {
+        el.textContent = 'Choose .txt file';
+        el.style.color = 'var(--text-faint)';
+        el.style.fontWeight = '';
+      }
+    }
+
+    function escHtml(str) {
+      return String(str)
+        .replace(/&/g,'&amp;').replace(/</g,'&lt;')
+        .replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    function showError(msg) {
+      const box = document.getElementById('errorBox');
+      box.textContent = msg;
+      box.style.display = 'block';
+    }
+
+    function reset() {
+      document.getElementById('errorBox').style.display = 'none';
+      document.getElementById('stats').style.display    = 'none';
+      document.getElementById('filterBar').style.display = 'none';
+      document.getElementById('results').innerHTML = '';
+    }
+
+    // ── Filter ─────────────────────────────────────────────────
+    function filter(label) {
+      document.querySelectorAll('.filter-pill').forEach(b => {
+        b.className = 'filter-pill';
+        if (b.dataset.filter === label) b.classList.add('active-' + label);
+      });
+      document.querySelectorAll('.match-card').forEach(card => {
+        card.classList.toggle('hidden-card', label !== 'all' && card.dataset.label !== label);
+      });
+    }
+
+    // ── Compare ────────────────────────────────────────────────
+    async function compare() {
+      const docA = document.getElementById('docA').files[0];
+      const docB = document.getElementById('docB').files[0];
+      const btn  = document.getElementById('compareBtn');
+      reset();
+
+      if (!docA || !docB) { showError('Please select both .txt files before comparing.'); return; }
+
+      btn.disabled = true;
+      const spinner = document.getElementById('spinner');
+      spinner.style.display = 'flex';
+
+      const form = new FormData();
+      form.append('doc_a', docA);
+      form.append('doc_b', docB);
+      form.append('classifier', 'lr');
+
+      try {
+        const res  = await fetch('/compare-text', { method: 'POST', body: form });
+        const data = await res.json();
+        if (!res.ok) { showError(data.error || 'Something went wrong.'); return; }
+
+        const lc = data.label_counts || {};
+        document.getElementById('statA').textContent = data.clauses_a_count;
+        document.getElementById('statB').textContent = data.clauses_b_count;
+        document.getElementById('statM').textContent = data.matches.length;
+        document.getElementById('statE').textContent = lc.entailment    || 0;
+        document.getElementById('statC').textContent = lc.contradiction || 0;
+        document.getElementById('statN').textContent = lc.neutral       || 0;
+        document.getElementById('stats').style.display = 'grid';
+
+        if (!data.matches.length) {
+          document.getElementById('results').innerHTML =
+            `<p style="text-align:center; font-size:0.85rem; padding:3rem 0;" class="text-faint">No matching clauses found between the two documents.</p>`;
+          return;
+        }
+
+        const filterBar = document.getElementById('filterBar');
+        filterBar.style.display = 'flex';
+        filter('all');
+
+        document.getElementById('results').innerHTML = data.matches.map((m, i) => {
+          const label = m.label || 'neutral';
+          const proba = m.probabilities
+            ? Object.entries(m.probabilities).map(([l, p]) =>
+                `<span class="badge badge-${l}">${l} ${(p * 100).toFixed(1)}%</span>`
+              ).join('')
+            : '';
+          return `
+            <div class="match-card" data-label="${label}">
+              <div class="match-header">
+                <span style="font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em;" class="text-faint">Match ${i + 1}</span>
+                <span class="badge badge-${label}">${label}</span>
+              </div>
+              ${proba ? `<div style="padding:0.5rem 1.25rem; display:flex; flex-wrap:wrap; gap:0.4rem;" class="match-divider">${proba}</div>` : ''}
+              ${m.reason ? `<p style="padding:0.5rem 1.25rem; font-size:0.75rem; font-style:italic;" class="text-faint match-divider">${escHtml(m.reason)}</p>` : ''}
+              <div class="clauses-grid">
+                <div class="clause-pane">
+                  <p style="font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem;" class="text-faint">${escHtml(data.doc_a_name)}</p>
+                  <p style="font-size:0.82rem; line-height:1.65;" class="text-main">${escHtml(m.clause_a)}</p>
+                </div>
+                <div class="clause-pane">
+                  <p style="font-size:0.65rem; font-weight:700; text-transform:uppercase; letter-spacing:0.1em; margin-bottom:0.5rem;" class="text-faint">${escHtml(data.doc_b_name)}</p>
+                  <p style="font-size:0.82rem; line-height:1.65;" class="text-main">${escHtml(m.clause_b)}</p>
+                </div>
+              </div>
+            </div>`;
+        }).join('');
+
+      } catch (err) {
+        showError('Network error: ' + err.message);
+      } finally {
+        btn.disabled = false;
+        spinner.style.display = 'none';
+      }
+    }
+  </script>
+</body>
+</html>

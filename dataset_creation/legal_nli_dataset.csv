@@ -1,0 +1,841 @@
+sentence1,sentence2,gold_label
+I don't see a document provided. Please provide the document and I will extract the distinct legal clauses for you.,"The document is missing, so please provide it to me.",entailment
+I don't see a document provided. Please provide the document and I will extract the distinct legal clauses for you.,A document has been provided as requested.,contradiction
+I don't see a document provided. Please provide the document and I will extract the distinct legal clauses for you.,You're welcome to share any other relevant information with me.,neutral
+The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement).,The rent for the apartment will start on the same day as the agreement begins.,entailment
+The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement).,The rent in respect of the ‘Demised Premises’ shall cease immediately after the Expiry Date of Agreement.,contradiction
+The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement).,The agreement includes a clause about property taxes that will be paid separately.,neutral
+"That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill.","The monthly rent for the Tenant is Rs.5000, excluding electricity and water bill.",entailment
+"That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill.","That the Tenant shall pay to the Owner a zero monthly rent of Rs.0, including electricity and water bill.",contradiction
+"That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill.",The Owner will provide a receipt for every payment made by the Tenant.,neutral
+"That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn.",The Tenant is responsible for paying a monthly charge of Rs.5000 for generator maintenance.,entailment
+"That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn.",There will be no monthly charges for the maintenance of Generator & Elevator.,contradiction
+"That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn.",The common areas are cleaned daily by a team of professional cleaners.,neutral
+That the Tenant shall pay for the running cost of elevator and generator separately to the Owner.,The Tenant is responsible for paying the separate costs of elevator and generator.,entailment
+That the Tenant shall pay for the running cost of elevator and generator separately to the Owner.,The Tenant will not be charged for the running cost of elevator and generator by the Owner.,contradiction
+That the Tenant shall pay for the running cost of elevator and generator separately to the Owner.,The building's maintenance manager is responsible for scheduling regular elevator maintenance.,neutral
+"That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly.",The Tenant is responsible for paying for the use of electricity and water during the Rent period.,entailment
+"That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly.",The Tenant is not required to pay for the use of electricity and water during the Rent period.,contradiction
+"That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly.",The Tenant must comply with all requirements specified in the lease agreement.,neutral
+The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque).,"The Tenant paid a cheque for Rs. 5000 as a security deposit on April 10, 2022.",entailment
+The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque).,The Owner is not entitled to any refund from the Tenant.,contradiction
+The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque).,The Tenant has already moved out of the rented property.,neutral
+"That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition.",The Tenant should receive all working appliances when taking possession of the premises.,entailment
+"That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition.",The Owner is not required to hand over any appliances to the Tenant.,contradiction
+"That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition.",The Tenant may request a replacement for a faulty appliance if it is still under warranty.,neutral
+"That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circumstances whatsoever and the same shall be used for the bonafide residential purposes only.",The Tenant is not allowed to sublease the entire property.,entailment
+"That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circumstances whatsoever and the same shall be used for the bonafide residential purposes only.",That the Tenant can freely sublet the premises without any restrictions.,contradiction
+"That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circumstances whatsoever and the same shall be used for the bonafide residential purposes only.",The Tenant's responsibilities under the lease include maintaining a safe living environment.,neutral
+"That the day-to-day minor repairs will be the responsibility for the Tenant at his/her own expense. However, any structural or major repairs, if so required, shall be carried out by the Owner.",The Tenant is responsible for paying for minor repairs.,entailment
+"That the day-to-day minor repairs will be the responsibility for the Tenant at his/her own expense. However, any structural or major repairs, if so required, shall be carried out by the Owner.",The day-to-day minor repairs will be carried out and paid for by the Owner.,contradiction
+"That the day-to-day minor repairs will be the responsibility for the Tenant at his/her own expense. However, any structural or major repairs, if so required, shall be carried out by the Owner.",The Landlord has a team of contractors who specialize in structural repairs.,neutral
+"That no structural additions or alterations shall be made by the Tenant in the premises without the prior written consent of the Owner but the Tenant can install air-conditioners in the space provided and other electrical gadgets and make such changes for the purposes as may be necessary, at his own cost.",The Tenant needs to get the Owner's permission before making any structural changes.,entailment
+"That no structural additions or alterations shall be made by the Tenant in the premises without the prior written consent of the Owner but the Tenant can install air-conditioners in the space provided and other electrical gadgets and make such changes for the purposes as may be necessary, at his own cost.",The Tenant can install air-conditioners in the space without getting the Owner's consent and make as many electrical changes as they want.,contradiction
+"That no structural additions or alterations shall be made by the Tenant in the premises without the prior written consent of the Owner but the Tenant can install air-conditioners in the space provided and other electrical gadgets and make such changes for the purposes as may be necessary, at his own cost.",The premises require regular maintenance to ensure that all electrical systems function properly.,neutral
+"That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required.",The Owner may send his authorized agent to inspect the property every month.,entailment
+"That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required.",The Owner shall not enter the premises without prior written permission from the tenant.,contradiction
+"That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required.",Regular inspections are important for maintaining a rental property's condition.,neutral
+"That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests.",The tenant is responsible for following local health codes.,entailment
+"That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests.",The tenant can use the premises for commercial activities like running a restaurant.,contradiction
+"That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests.",The tenant has been living in the premises for over a year now.,neutral
+"That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner.",The Owner is responsible for paying property taxes on the premises.,entailment
+"That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner.",The Owner is exempt from paying all taxes and cesses levied on the premises.,contradiction
+"That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner.",The local government has increased taxes on residential properties recently.,neutral
+"That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises.",The Owner's responsibility includes protecting the Tenant from any potential lawsuits related to property ownership.,entailment
+"That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises.",The Owner will deliberately neglect their duty and allow the Tenant to be sued by another party.,contradiction
+"That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises.",The quiet possession of the premises is a common concern for many landlords.,neutral
+That this Rent Agreement can be terminated before the expiry of this tenancy period by serving,This Rent Agreement can be ended early with a notice.,entailment
+That this Rent Agreement can be terminated before the expiry of this tenancy period by serving,The rent agreement will automatically terminate upon completion of its fixed term.,contradiction
+That this Rent Agreement can be terminated before the expiry of this tenancy period by serving,A tenant's rights and responsibilities are outlined in this contract.,neutral
+This lease for purposes of payment of rent and period of lease shall be deemed to have commenced from___________,The start date of this lease is the same as the commencement date.,entailment
+This lease for purposes of payment of rent and period of lease shall be deemed to have commenced from___________,"This lease has been in effect since January 1st, despite no specific commencement date being stated.",contradiction
+This lease for purposes of payment of rent and period of lease shall be deemed to have commenced from___________,The landlord and tenant must agree on a clear start date for the lease in writing.,neutral
+"This lease shall be in force for a period of_____ years certain from ___________. The Lessee shall, however, have the option to continue the lease thereafter for a further period upto ________ years.",The minimum duration of this lease is ____ years.,entailment
+"This lease shall be in force for a period of_____ years certain from ___________. The Lessee shall, however, have the option to continue the lease thereafter for a further period upto ________ years.",This lease will expire immediately after signing.,contradiction
+"This lease shall be in force for a period of_____ years certain from ___________. The Lessee shall, however, have the option to continue the lease thereafter for a further period upto ________ years.",The lease agreement must be approved by both parties before it can be finalized.,neutral
+The Lessee shall be at liberty to vacate the `said premises or part thereof' at any time during the period of lease on giving ________ month/s notice.,Giving one month's notice is sufficient for the Lessee to vacate the said premises.,entailment
+The Lessee shall be at liberty to vacate the `said premises or part thereof' at any time during the period of lease on giving ________ month/s notice.,The Lessee is not allowed to vacate the said premises at any time during the period of lease without written permission from the Lessor.,contradiction
+The Lessee shall be at liberty to vacate the `said premises or part thereof' at any time during the period of lease on giving ________ month/s notice.,The Lessee has been renting the property for several months and plans to continue their stay.,neutral
+The Lessee shall pay to the Lessor/s in respect of the `said premises' a monthly rental of Rs.____________ (Rupees _____________________________________________ only) for the certain period of lease and a monthly rental of Rs. __________ for the option period of lease payable within the fifth working day of each succeeding calendar month.,"The Lessee will pay the Lessor a total of two monthly rentals, one for the initial lease period and another for the option period.",entailment
+The Lessee shall pay to the Lessor/s in respect of the `said premises' a monthly rental of Rs.____________ (Rupees _____________________________________________ only) for the certain period of lease and a monthly rental of Rs. __________ for the option period of lease payable within the fifth working day of each succeeding calendar month.,There is no rental payment due to the Lessor from the Lessee at any time during the lease periods.,contradiction
+The Lessee shall pay to the Lessor/s in respect of the `said premises' a monthly rental of Rs.____________ (Rupees _____________________________________________ only) for the certain period of lease and a monthly rental of Rs. __________ for the option period of lease payable within the fifth working day of each succeeding calendar month.,The Lessee has been renting properties in this city for over five years now.,neutral
+The Lessee has paid to the Lessor / s a sum of Rs. _________ only being ___________ month / s rent in respect of the ‘said premises' as deposit of rent to be adjusted towards the rent for the last ______________ month / s of the tenancy.,"The Lessee has paid a sum of Rs. 10,000 only being 6 months rent in respect of the said premises as deposit of rent to be adjusted towards the rent for the last 3 months of the tenancy.",entailment
+The Lessee has paid to the Lessor / s a sum of Rs. _________ only being ___________ month / s rent in respect of the ‘said premises' as deposit of rent to be adjusted towards the rent for the last ______________ month / s of the tenancy.,The Lessee has not paid any amount to the Lessor for the said premises.,contradiction
+The Lessee has paid to the Lessor / s a sum of Rs. _________ only being ___________ month / s rent in respect of the ‘said premises' as deposit of rent to be adjusted towards the rent for the last ______________ month / s of the tenancy.,"The Lessee's monthly rent for the premises is Rs. 5,000.",neutral
+"The payment of all taxes, rates, cess and other levy including penalties, if any, charged thereon in respect of the `said premises', such as Corporation / Municipal / Panchayat Tax, Urban Land Tax, etc., due to the State Government, Central Government or other local or other civic, including enhancements and new introductions shall be to the account of the Lessor.",The Corporation / Municipal / Panchayat Tax is a tax charged on the said premises.,entailment
+"The payment of all taxes, rates, cess and other levy including penalties, if any, charged thereon in respect of the `said premises', such as Corporation / Municipal / Panchayat Tax, Urban Land Tax, etc., due to the State Government, Central Government or other local or other civic, including enhancements and new introductions shall be to the account of the Lessor.",The payment of all taxes and rates for the said premises is exempt from the State Government's jurisdiction.,contradiction
+"The payment of all taxes, rates, cess and other levy including penalties, if any, charged thereon in respect of the `said premises', such as Corporation / Municipal / Panchayat Tax, Urban Land Tax, etc., due to the State Government, Central Government or other local or other civic, including enhancements and new introductions shall be to the account of the Lessor.",The local civic body is responsible for collecting various types of taxes in the city.,neutral
+"The Lessee shall be at liberty to pay the above tax, rate or cess or other levy including penalties, if any, charged thereon in case of default or delay by the Lessor and adjust the amount so paid together, with interest and other incidental expenses from out of rents in respect of the `said premises' becoming due immediately after the said payment or demand reimbursement of all such amounts, costs, expenses, etc., with interest @ ________ % per annum from the date of such payments until realisation by the Lessee.",The Lessee shall be responsible for paying any penalties charged by the Lessor in case of default.,entailment
+"The Lessee shall be at liberty to pay the above tax, rate or cess or other levy including penalties, if any, charged thereon in case of default or delay by the Lessor and adjust the amount so paid together, with interest and other incidental expenses from out of rents in respect of the `said premises' becoming due immediately after the said payment or demand reimbursement of all such amounts, costs, expenses, etc., with interest @ ________ % per annum from the date of such payments until realisation by the Lessee.","The Lessee is not required to pay any tax or penalty, even if the Lessor defaults on payment.",contradiction
+"The Lessee shall be at liberty to pay the above tax, rate or cess or other levy including penalties, if any, charged thereon in case of default or delay by the Lessor and adjust the amount so paid together, with interest and other incidental expenses from out of rents in respect of the `said premises' becoming due immediately after the said payment or demand reimbursement of all such amounts, costs, expenses, etc., with interest @ ________ % per annum from the date of such payments until realisation by the Lessee.",The Lessee can choose to pay the tax or penalty online using the Lessor's official website.,neutral
+Service tax (if applicable) will also be borne and paid by lessor (landlord).,The lessor is responsible for paying service tax if it applies.,entailment
+Service tax (if applicable) will also be borne and paid by lessor (landlord).,The lessee is solely responsible for paying all service taxes.,contradiction
+Service tax (if applicable) will also be borne and paid by lessor (landlord).,Service tax rates vary depending on the location and type of property.,neutral
+"The Lessor shall, at his / their own cost, carry out all repairs including periodical painting of the `said premises'. The periodicity of such painting will be once in 3 - 5 years.",The Lessor will paint the premises every 4 years.,entailment
+"The Lessor shall, at his / their own cost, carry out all repairs including periodical painting of the `said premises'. The periodicity of such painting will be once in 3 - 5 years.","The Lessee is responsible for carrying out all repairs, including periodical painting, and shall do so at their own cost.",contradiction
+"The Lessor shall, at his / their own cost, carry out all repairs including periodical painting of the `said premises'. The periodicity of such painting will be once in 3 - 5 years.",The Lessor has a team of skilled painters who ensure the premises are well-maintained.,neutral
+"If the Lessor fails to carry out such repairs including periodical whitewashing and painting, the Lessee may call upon the Lessor in writing to do the same within one month from the date of receipt of such request and if the Lessor fails to carry out the same within that time, the Lessee shall be at liberty to get it done and adjust the amount spent or expended or such repairs, etc., with interest _______ % per annum towards the rent payable to the Lessor or the Lessee shall have the right to recover the same from the Lessor.",The Lessee is entitled to request the Lessor to carry out periodical whitewashing and painting.,entailment
+"If the Lessor fails to carry out such repairs including periodical whitewashing and painting, the Lessee may call upon the Lessor in writing to do the same within one month from the date of receipt of such request and if the Lessor fails to carry out the same within that time, the Lessee shall be at liberty to get it done and adjust the amount spent or expended or such repairs, etc., with interest _______ % per annum towards the rent payable to the Lessor or the Lessee shall have the right to recover the same from the Lessor.",The Lessee has no obligation to perform any repairs if the Lessor fails to do so.,contradiction
+"If the Lessor fails to carry out such repairs including periodical whitewashing and painting, the Lessee may call upon the Lessor in writing to do the same within one month from the date of receipt of such request and if the Lessor fails to carry out the same within that time, the Lessee shall be at liberty to get it done and adjust the amount spent or expended or such repairs, etc., with interest _______ % per annum towards the rent payable to the Lessor or the Lessee shall have the right to recover the same from the Lessor.",The Lessee can also hire a third-party contractor for such repairs.,neutral
+The Lessee shall be at liberty to under-lease / sub-lease the `said premises' or part thereof to any of its subsidiaries or to any other party.,This includes all of the company's international subsidiaries.,entailment
+The Lessee shall be at liberty to under-lease / sub-lease the `said premises' or part thereof to any of its subsidiaries or to any other party.,The Lessee is prohibited from leasing the premises to anyone.,contradiction
+The Lessee shall be at liberty to under-lease / sub-lease the `said premises' or part thereof to any of its subsidiaries or to any other party.,The said premises are located in a prime commercial area.,neutral
+The Lessee shall have the right to utilise the leased premises or part thereof for any of their various needs.,The Lessee can use the rented space for personal and business purposes.,entailment
+The Lessee shall have the right to utilise the leased premises or part thereof for any of their various needs.,The Lessee is prohibited from using the rented space for any purpose.,contradiction
+The Lessee shall have the right to utilise the leased premises or part thereof for any of their various needs.,The Lessee must obtain prior permission to sublease the premises.,neutral
+"The Lessor shall grant all rights of way, water, air, light and privy and other easements appertaining to the `said premises'.","All rights of way, water, air, light, and privy easements will be granted as part of this agreement.",entailment
+"The Lessor shall grant all rights of way, water, air, light and privy and other easements appertaining to the `said premises'.","The Lessor reserves all rights of way, water, air, light, and privy easements for itself.",contradiction
+"The Lessor shall grant all rights of way, water, air, light and privy and other easements appertaining to the `said premises'.",The lessor's obligations in the lease agreement include providing necessary utilities.,neutral
+"The Lessor has no objection to the Lessee in installing the exclusive generator sets for the use of the Office whether such generator sets are owned by the Lessee or taken on hire by a Third Party for the exclusive use of the Lessee. Further, the Lessor agrees to provide suitable space with proper enclosures for installation of generator set free of cost.",The Lessee can install their own generator sets at the Office without any issues from the Lessor.,entailment
+"The Lessor has no objection to the Lessee in installing the exclusive generator sets for the use of the Office whether such generator sets are owned by the Lessee or taken on hire by a Third Party for the exclusive use of the Lessee. Further, the Lessor agrees to provide suitable space with proper enclosures for installation of generator set free of cost.",The Lessor explicitly prohibits the Lessee from installing any generator sets on the premises.,contradiction
+"The Lessor has no objection to the Lessee in installing the exclusive generator sets for the use of the Office whether such generator sets are owned by the Lessee or taken on hire by a Third Party for the exclusive use of the Lessee. Further, the Lessor agrees to provide suitable space with proper enclosures for installation of generator set free of cost.",The installation of generator sets is a common practice in many office buildings to ensure power supply.,neutral
+The Lessee shall have exclusive right on the parking space for parking of,The Lessee is allowed to park their vehicle in the designated space.,entailment
+The Lessee shall have exclusive right on the parking space for parking of,The parking space must be shared with other individuals.,contradiction
+The Lessee shall have exclusive right on the parking space for parking of,Parking spaces are a common feature in many office buildings.,neutral
+It's raining outside.,I'm carrying an umbrella with me today because it's raining.,entailment
+It's raining outside.,"The sun is shining brightly outside, so it can't be raining.",contradiction
+It's raining outside.,Some people prefer to stay indoors when the weather isn't perfect.,neutral
+I usually wake up at 7am every morning.,I brush my teeth after waking up.,entailment
+I usually wake up at 7am every morning.,"I don't have a morning routine, I just hit the snooze button all day.",contradiction
+I usually wake up at 7am every morning.,My favorite coffee shop is near my house.,neutral
+I had a sandwich for lunch.,The sandwich was made with turkey meat.,entailment
+I had a sandwich for lunch.,I didn't have anything to eat for lunch.,contradiction
+I had a sandwich for lunch.,My friend had soup for lunch.,neutral
+I'm planning to go to the beach with my friends this weekend.,We'll be taking a picnic lunch and plenty of water with us.,entailment
+I'm planning to go to the beach with my friends this weekend.,"It's raining on Saturday, so I won't be able to make it to the beach.",contradiction
+I'm planning to go to the beach with my friends this weekend.,Do you think it will be crowded at the beach this weekend?,neutral
+I got stuck in traffic on my way to the meeting.,That's why I was late for our discussion this morning.,entailment
+I got stuck in traffic on my way to the meeting.,I arrived at the office early and had some free time before the meeting.,contradiction
+I got stuck in traffic on my way to the meeting.,"My bus broke down, but that wouldn't have affected my schedule anyway.",neutral
+The movie 'Inception' is a mind-bending experience.,Christopher Nolan's direction in 'Inception' was widely praised by critics and audiences alike.,entailment
+The movie 'Inception' is a mind-bending experience.,I didn't enjoy watching 'Inception' because it was too confusing for me.,contradiction
+The movie 'Inception' is a mind-bending experience.,Have you seen any other movies directed by Christopher Nolan?,neutral
+Sarah usually works out with her friend Emily three times a week.,They try to stay active and healthy together.,entailment
+Sarah usually works out with her friend Emily three times a week.,"Sarah never exercises with anyone, she prefers solo workouts.",contradiction
+Sarah usually works out with her friend Emily three times a week.,Her favorite type of exercise is hiking in the nearby mountains.,neutral
+I take the bus to work every day.,My commute is about an hour long because of rush hour traffic.,entailment
+I take the bus to work every day.,I actually drive a car and never ride the bus.,contradiction
+I take the bus to work every day.,"Some people walk to work, but I don't think that's a good option for me.",neutral
+The new climate bill was signed into law yesterday.,It marked a major shift in the country's energy policy.,entailment
+The new climate bill was signed into law yesterday.,There is no such bill and it has not been passed by congress.,contradiction
+The new climate bill was signed into law yesterday.,The president has been criticized for his handling of environmental issues.,neutral
+I enjoy painting watercolors in my free time.,My favorite medium to work with is indeed watercolor paint.,entailment
+I enjoy painting watercolors in my free time.,I'm actually a skilled woodcarver and have no interest in painting.,contradiction
+I enjoy painting watercolors in my free time.,"I've always been fascinated by the Impressionist art movement, which heavily features watercolors.",neutral
+I am requesting a day off on Friday to attend to a family matter.,"My family member is ill and needs my care, so I will be taking the entire week off.",entailment
+I am requesting a day off on Friday to attend to a family matter.,"The company policy states that employees are not allowed to take Fridays off without prior approval, but I'm taking one anyway.",contradiction
+I am requesting a day off on Friday to attend to a family matter.,I've noticed that our team has been working a lot of overtime lately and think we could use some extra time off.,neutral
+The manager said that the employee's sales numbers were below expectations.,"As a result, the manager decided to provide additional training to improve the employee's performance.",entailment
+The manager said that the employee's sales numbers were below expectations.,The manager was extremely pleased with the employee's sales numbers and gave them a raise.,contradiction
+The manager said that the employee's sales numbers were below expectations.,The company is considering implementing a new performance evaluation system across all departments.,neutral
+The project deadline is next Friday at 5 PM.,I will make sure to finish my task before the deadline.,entailment
+The project deadline is next Friday at 5 PM.,We can push the deadline back by a week if needed.,contradiction
+The project deadline is next Friday at 5 PM.,Have you discussed the deadline with the team lead?,neutral
+The meeting was originally scheduled for tomorrow at 2 PM.,It has been rescheduled to next Wednesday at the same time.,entailment
+The meeting was originally scheduled for tomorrow at 2 PM.,The meeting will now take place on Saturday instead of tomorrow.,contradiction
+The meeting was originally scheduled for tomorrow at 2 PM.,Has anyone seen the updated meeting schedule?,neutral
+"The company offered me a salary of $60,000.",This was lower than my expected offer from another company.,entailment
+"The company offered me a salary of $60,000.","I actually requested and received a salary of $80,000 from the company.",contradiction
+"The company offered me a salary of $60,000.","My previous job had a salary range of $50,000 to $70,000.",neutral
+Remote work arrangements can be approved for employees who have been with the company for at least one year.,Newly hired employees are eligible to apply for remote work after completing their probationary period.,entailment
+Remote work arrangements can be approved for employees who have been with the company for at least one year.,"All employees, regardless of tenure, are prohibited from working remotely.",contradiction
+Remote work arrangements can be approved for employees who have been with the company for at least one year.,The HR department will be offering workshops on how to effectively manage a team in a remote work setting.,neutral
+The workplace must have a clear emergency exit plan.,This plan should be posted in multiple languages to ensure all employees can understand it.,entailment
+The workplace must have a clear emergency exit plan.,Emergency exits are not necessary if the building has a reliable fire suppression system.,contradiction
+The workplace must have a clear emergency exit plan.,A regular safety audit is required for any new workplace policy.,neutral
+Please report to the HR department on your first day of work.,"The HR department is located in building A, where you can find them.",entailment
+Please report to the HR department on your first day of work.,"You don't need to go anywhere for your first day, just email us.",contradiction
+Please report to the HR department on your first day of work.,I'm excited to meet our new team member and get started on their projects.,neutral
+All employees are required to follow a strict data privacy policy when handling company records.,This means that any unauthorized disclosure of confidential information will be considered a serious breach of company protocol.,entailment
+All employees are required to follow a strict data privacy policy when handling company records.,Employees can share personal data freely with each other without following the standard data protection guidelines.,contradiction
+All employees are required to follow a strict data privacy policy when handling company records.,The HR department is responsible for monitoring and enforcing this policy to ensure compliance.,neutral
+The team lead is responsible for making important decisions.,The project manager will ensure the team lead's decisions are implemented effectively.,entailment
+The team lead is responsible for making important decisions.,The team members decide on their own who should make important decisions.,contradiction
+The team lead is responsible for making important decisions.,Team leads often work closely with HR to manage employee conflicts.,neutral
+The service contract specifies a payment term of 30 days.,Payments are due within one month from the invoice date.,entailment
+The service contract specifies a payment term of 30 days.,The payment term is only 15 days for all customers.,contradiction
+The service contract specifies a payment term of 30 days.,Late fees may be applied if payments are not received on time.,neutral
+The employment agreement includes a termination clause that allows for immediate dismissal with cause.,This means the employee can be fired without notice if they are found to have committed misconduct at work.,entailment
+The employment agreement includes a termination clause that allows for immediate dismissal with cause.,"The employer is obligated to provide the employee with six months' severance pay in case of termination, regardless of cause.",contradiction
+The employment agreement includes a termination clause that allows for immediate dismissal with cause.,"Termination clauses are a common feature of employment agreements and are used for various purposes, including settling disputes between employers and employees.",neutral
+The confidentiality clause in the NDA prohibits disclosure of proprietary information.,This means that employees will be held liable for any breaches of confidentiality.,entailment
+The confidentiality clause in the NDA prohibits disclosure of proprietary information.,The NDA actually encourages the sharing of confidential information with third-party vendors.,contradiction
+The confidentiality clause in the NDA prohibits disclosure of proprietary information.,Confidentiality clauses are commonly included in non-disclosure agreements to protect intellectual property.,neutral
+The software license agreement includes a liability limitation clause.,This means that the licensor is not responsible for any damages caused by the use of the software.,entailment
+The software license agreement includes a liability limitation clause.,"The software license agreement does not include a liability limitation clause, but instead holds the licensor fully liable for any damages.",contradiction
+The software license agreement includes a liability limitation clause.,The company's lawyers are reviewing the software license agreement to ensure compliance with relevant laws and regulations.,neutral
+The vendor agreement includes an indemnification clause to protect the client from potential losses.,This clause will cover all financial damages resulting from the vendor's negligence.,entailment
+The vendor agreement includes an indemnification clause to protect the client from potential losses.,There is no indemnification clause in the vendor agreement.,contradiction
+The vendor agreement includes an indemnification clause to protect the client from potential losses.,The client may request additional protection measures beyond the indemnification clause.,neutral
+A force majeure clause in a supply contract may relieve parties from liability for non-performance due to unforeseen circumstances.,"Examples of such unforeseen circumstances include natural disasters, wars, and pandemic outbreaks.",entailment
+A force majeure clause in a supply contract may relieve parties from liability for non-performance due to unforeseen circumstances.,"The company is fully responsible for any delays or cancellations caused by force majeure, regardless of the cause.",contradiction
+A force majeure clause in a supply contract may relieve parties from liability for non-performance due to unforeseen circumstances.,Force majeure clauses can be complex and may require additional documentation to ensure clarity and effectiveness.,neutral
+The governing law clause explicitly states that the courts of California have jurisdiction over any disputes arising from this contract.,"Therefore, any court cases related to this contract will be heard in a California court.",entailment
+The governing law clause explicitly states that the courts of California have jurisdiction over any disputes arising from this contract.,"However, the parties involved agree that only federal courts shall have jurisdiction over disputes related to this contract.",contradiction
+The governing law clause explicitly states that the courts of California have jurisdiction over any disputes arising from this contract.,"The governing law clause also covers lawsuits filed outside of California, but does not specify how these would be handled.",neutral
+The software company retains ownership of all intellectual property rights developed during the project.,"This includes all patents, trademarks, and copyrights created by our team members.",entailment
+The software company retains ownership of all intellectual property rights developed during the project.,We reserve no exclusive rights to any ideas or concepts generated by freelancers.,contradiction
+The software company retains ownership of all intellectual property rights developed during the project.,"However, we may need to discuss specific licensing agreements for external assets used in the project.",neutral
+The non-compete clause in John's employment contract prohibits him from working for a competitor for two years after leaving the company.,John cannot work as a marketing manager at ABC Inc. for one year after resigning from his position at DEF Corp.,entailment
+The non-compete clause in John's employment contract prohibits him from working for a competitor for two years after leaving the company.,"There is no non-compete clause in John's employment contract, and he can freely join any competitor immediately after leaving DEF Corp.",contradiction
+The non-compete clause in John's employment contract prohibits him from working for a competitor for two years after leaving the company.,"John's non-compete clause only applies to senior management positions, not entry-level roles.",neutral
+All disputes between the parties must be resolved through arbitration.,Arbitration will take place at a location to be determined by the arbitrator.,entailment
+All disputes between the parties must be resolved through arbitration.,"The parties have agreed to settle their disputes in court, not through arbitration.",contradiction
+All disputes between the parties must be resolved through arbitration.,Dispute resolution can also involve negotiation and mediation in addition to arbitration.,neutral
+A tenant is expected to maintain a clean and safe living environment.,This includes regular trash removal and keeping the kitchen counters clear of clutter.,entailment
+A tenant is expected to maintain a clean and safe living environment.,The landlord is fully responsible for any damage or mess caused by their own negligence.,contradiction
+A tenant is expected to maintain a clean and safe living environment.,"However, if there's a pest infestation, it's usually best to contact the property manager first.",neutral
+A landlord is required to maintain the habitability of a rental property.,This includes providing working plumbing and heating systems.,entailment
+A landlord is required to maintain the habitability of a rental property.,The landlord has no responsibility for ensuring the building remains habitable if a tenant damages it.,contradiction
+A landlord is required to maintain the habitability of a rental property.,Some states have specific regulations regarding lead paint in older rentals.,neutral
+Borrowers are expected to repay their loans on time.,Late payments may result in increased interest rates.,entailment
+Borrowers are expected to repay their loans on time.,Borrowers never have to pay back the full amount of a loan.,contradiction
+Borrowers are expected to repay their loans on time.,Repayment schedules can vary depending on individual lender requirements.,neutral
+A lender can charge interest on overdue payments according to the loan agreement.,"If a borrower is late with their payment, they will be charged interest.",entailment
+A lender can charge interest on overdue payments according to the loan agreement.,Charging interest on overdue payments is not allowed under any circumstances.,contradiction
+A lender can charge interest on overdue payments according to the loan agreement.,The lender's ability to charge interest on overdue payments can be affected by local laws and regulations.,neutral
+A contract typically allows for termination with notice if one party fails to perform their obligations.,"In most cases, a contract can be terminated immediately without notice if the defaulting party is in a state of insolvency.",entailment
+A contract typically allows for termination with notice if one party fails to perform their obligations.,The contract's terms specify that it can only be terminated without notice by mutual agreement between both parties.,contradiction
+A contract typically allows for termination with notice if one party fails to perform their obligations.,Some contracts include clauses allowing for termination with notice due to unforeseen circumstances beyond one party's control.,neutral
+The contract states that the goods must be delivered within six weeks.,This means that failure to deliver on time will result in a penalty clause being activated.,entailment
+The contract states that the goods must be delivered within six weeks.,"The customer can take possession of the goods at their own convenience, without any specific deadline.",contradiction
+The contract states that the goods must be delivered within six weeks.,"The supplier has been experiencing production delays, and is unsure if they can meet the current delivery timeframe.",neutral
+The manufacturer guarantees that the product will be free from defects in material and workmanship for a period of two years.,This warranty does not cover damage caused by misuse or neglect.,entailment
+The manufacturer guarantees that the product will be free from defects in material and workmanship for a period of two years.,The product is guaranteed to be defective for its entire lifespan.,contradiction
+The manufacturer guarantees that the product will be free from defects in material and workmanship for a period of two years.,A similar warranty clause can also be found in other consumer electronics products.,neutral
+A contract between two parties requires written consent for assignment.,Assignment of the contract is possible only after obtaining explicit consent in writing.,entailment
+A contract between two parties requires written consent for assignment.,Written consent for assignment is not necessary in this contractual agreement.,contradiction
+A contract between two parties requires written consent for assignment.,Some contracts may require oral consent from the parties involved.,neutral
+My subscription will automatically renew at the end of the month.,I will receive a reminder email about the upcoming renewal.,entailment
+My subscription will automatically renew at the end of the month.,I cancelled my subscription before it could renew automatically.,contradiction
+My subscription will automatically renew at the end of the month.,The company I subscribe to offers manual renewal options for customers who prefer it.,neutral
+The company's software licensing agreement prohibits the installation of the licensed software on more than two computers.,Each computer running the licensed software must be registered with the company's support team within one week of installation.,entailment
+The company's software licensing agreement prohibits the installation of the licensed software on more than two computers.,The employees are allowed to install the licensed software on all their workstations and laptops without any restrictions.,contradiction
+The company's software licensing agreement prohibits the installation of the licensed software on more than two computers.,"The company's software licensing agreement has a section dedicated to explaining its terms and conditions, which can be found in the documentation folder.",neutral
+Our company will retain personal data for a minimum of 5 years in accordance with GDPR regulations.,This retention period can be extended to up to 10 years if required by law.,entailment
+Our company will retain personal data for a minimum of 5 years in accordance with GDPR regulations.,We do not need to store any personal data beyond the end of each project.,contradiction
+Our company will retain personal data for a minimum of 5 years in accordance with GDPR regulations.,The GDPR does not specify a maximum time limit for retaining sensitive information.,neutral
+We collect user data to provide personalized recommendations.,This is necessary for our platform's functionality.,entailment
+We collect user data to provide personalized recommendations.,We do not collect any user data whatsoever.,contradiction
+We collect user data to provide personalized recommendations.,Our users' consent is reviewed by a third-party organization.,neutral
+We prohibit the posting of content that infringes on the intellectual property rights of others.,"Examples of such infringement include, but are not limited to, copyright and trademark violations.",entailment
+We prohibit the posting of content that infringes on the intellectual property rights of others.,"In fact, we encourage users to share copyrighted material for educational purposes.",contradiction
+We prohibit the posting of content that infringes on the intellectual property rights of others.,Users can report any suspected IP infringement to our support team for review.,neutral
+We may share your personal data with third-party service providers to improve our services.,"This includes sharing your data for marketing purposes, but only with reputable companies.",entailment
+We may share your personal data with third-party service providers to improve our services.,"We will never share your data with anyone, including our own employees.",contradiction
+We may share your personal data with third-party service providers to improve our services.,Our policy on data sharing with third parties is outlined in the European Union's General Data Protection Regulation.,neutral
+Our website uses cookies to enhance user experience and analyze traffic.,This is necessary for our website to function properly.,entailment
+Our website uses cookies to enhance user experience and analyze traffic.,We do not use any tracking cookies on our website.,contradiction
+Our website uses cookies to enhance user experience and analyze traffic.,Cookies are small text files stored on your device when you visit a website.,neutral
+Individuals have the right to access their personal data.,This access is free of charge for the individual.,entailment
+Individuals have the right to access their personal data.,The government can deny individuals access to their personal data at any time.,contradiction
+Individuals have the right to access their personal data.,Accessing personal data may be subject to certain conditions or regulations.,neutral
+Companies are required to notify their customers within 72 hours of a data breach.,The deadline for notifying customers about a data breach is typically around three days.,entailment
+Companies are required to notify their customers within 72 hours of a data breach.,Data breaches do not require any notification from companies to affected parties.,contradiction
+Companies are required to notify their customers within 72 hours of a data breach.,Some countries have different regulations regarding the timing and content of data breach notifications.,neutral
+All employees are required to comply with the local laws and regulations.,The company will be liable for any fines imposed by the government due to non-compliance.,entailment
+All employees are required to comply with the local laws and regulations.,Local laws do not apply to our international operations.,contradiction
+All employees are required to comply with the local laws and regulations.,The HR department is responsible for ensuring compliance with labor laws.,neutral
+Users are prohibited from using our platform for commercial purposes without explicit permission.,"To comply with the policy, we must obtain approval before monetizing our content on the platform.",entailment
+Users are prohibited from using our platform for commercial purposes without explicit permission.,Our company's new policy explicitly allows users to sell their products directly through our platform without any restrictions.,contradiction
+Users are prohibited from using our platform for commercial purposes without explicit permission.,The platform has a dedicated section for entrepreneurs and small business owners who want to reach a wider audience.,neutral
+The auditor shall have the right to inspect all financial records related to the service.,This includes access to bank statements and invoices for services rendered.,entailment
+The auditor shall have the right to inspect all financial records related to the service.,No external audit is permitted under this agreement.,contradiction
+The auditor shall have the right to inspect all financial records related to the service.,Audit rights are a standard clause in most service agreements.,neutral
+All contractors working on a project must have proof of liability insurance.,Contractors who do not provide proof of liability insurance will be rejected from the project.,entailment
+All contractors working on a project must have proof of liability insurance.,Proof of liability insurance is optional for all contractors.,contradiction
+All contractors working on a project must have proof of liability insurance.,Some government regulations require contractors to have specific types of insurance.,neutral
+The customer will be charged a penalty of $100 for every day the delivery is late.,"If the delivery is delayed, the customer will receive an invoice for the penalty fee.",entailment
+The customer will be charged a penalty of $100 for every day the delivery is late.,"There is no penalty charge for late delivery, regardless of how many days it takes.",contradiction
+The customer will be charged a penalty of $100 for every day the delivery is late.,The company has a policy of waiving penalties for customers who are experiencing shipping disruptions due to inclement weather.,neutral
+The company will adjust its prices due to the current inflation rate.,This means customers can expect higher bills in the coming months.,entailment
+The company will adjust its prices due to the current inflation rate.,Prices will remain unchanged despite the rising cost of living.,contradiction
+The company will adjust its prices due to the current inflation rate.,The company's financial team is reviewing options for managing the impact of inflation.,neutral
+We will process refunds within 30 days of receiving your return.,Refunds are typically processed within one month after we receive the returned item.,entailment
+We will process refunds within 30 days of receiving your return.,We will hold onto your refund for as long as it takes to resolve any issues with your order.,contradiction
+We will process refunds within 30 days of receiving your return.,You can initiate a return by contacting our customer support team.,neutral
+"The seller is holding $10,000 in escrow until the buyer provides proof of financing.",Proof of financing was provided by the buyer this morning.,entailment
+"The seller is holding $10,000 in escrow until the buyer provides proof of financing.",The buyer is not planning to provide any financing and wants to close the deal as soon as possible.,contradiction
+"The seller is holding $10,000 in escrow until the buyer provides proof of financing.",Escrow arrangements are commonly used in real estate transactions.,neutral
+The landlord requires a security deposit of $2000 from new tenants.,The tenant will receive the full security deposit back after moving out and cleaning the apartment.,entailment
+The landlord requires a security deposit of $2000 from new tenants.,There is no security deposit required for any tenant in this building.,contradiction
+The landlord requires a security deposit of $2000 from new tenants.,Some rental properties have a minimum credit score requirement to qualify for a lease.,neutral
+The company sends out invoices to customers on the 15th of every month.,"If a customer pays their invoice by the due date, they will not be charged late fees.",entailment
+The company sends out invoices to customers on the 15th of every month.,The company does not send out any invoices to customers at all.,contradiction
+The company sends out invoices to customers on the 15th of every month.,Most businesses use a regular billing cycle to ensure timely payments from their clients.,neutral
+A sudden increase in exchange rates can have a significant impact on a company's financial performance.,This is especially true for multinational corporations with international trade agreements.,entailment
+A sudden increase in exchange rates can have a significant impact on a company's financial performance.,Exchange rates are not affected by changes in global economic trends.,contradiction
+A sudden increase in exchange rates can have a significant impact on a company's financial performance.,The impact of exchange rate fluctuations on a company's profits can be complex to analyze.,neutral
+Both spouses are jointly and severally liable for payment of taxes.,The couple's accountant advised them to prioritize the wife's tax obligations due to her higher income.,entailment
+Both spouses are jointly and severally liable for payment of taxes.,"Only the husband is responsible for paying all their joint taxes, and not the wife.",contradiction
+Both spouses are jointly and severally liable for payment of taxes.,The tax code requires that both spouses report any business income on their individual returns.,neutral
+Financial institutions are required to file a comprehensive annual report with the SEC.,"This report must include detailed financial statements, such as balance sheets and income statements.",entailment
+Financial institutions are required to file a comprehensive annual report with the SEC.,The requirement for filing this report only applies to public companies.,contradiction
+Financial institutions are required to file a comprehensive annual report with the SEC.,The annual report is also used to disclose significant changes in a company's management structure.,neutral
+The doctor will insert a small camera through the patient's nose to examine the throat.,"This is called an endoscopy procedure, which helps diagnose and treat various conditions in the esophagus and stomach area.",entailment
+The doctor will insert a small camera through the patient's nose to examine the throat.,The patient will undergo open-heart surgery instead of an examination with a camera.,contradiction
+The doctor will insert a small camera through the patient's nose to examine the throat.,The doctor may use other diagnostic tools such as X-rays or CT scans to examine the throat.,neutral
+Students must complete their homework assignments within the given timeframe to avoid late penalties.,Late submissions will result in a reduction of points from the total score.,entailment
+Students must complete their homework assignments within the given timeframe to avoid late penalties.,There are no consequences for submitting homework after the deadline has passed.,contradiction
+Students must complete their homework assignments within the given timeframe to avoid late penalties.,The teacher will provide extra support during office hours for students struggling with their assignments.,neutral
+Quiet time is from 10 PM to 8 AM.,You must keep the noise level down during these hours.,entailment
+Quiet time is from 10 PM to 8 AM.,We encourage loud parties and gatherings at any time of day or night.,contradiction
+Quiet time is from 10 PM to 8 AM.,"The house has a soundproofing system, so you can play music as loudly as you like.",neutral
+We require a 5-year repayment period for all our loans.,This means you will make payments every month for 60 months.,entailment
+We require a 5-year repayment period for all our loans.,You can repay the loan in just one year and avoid any interest charges.,contradiction
+We require a 5-year repayment period for all our loans.,Our bank offers flexible repayment options to suit your needs.,neutral
+Our company will refund the full purchase price if you're not satisfied with our software within 30 days.,"If you request a refund, we'll process it promptly and issue a full refund within 5-7 business days.",entailment
+Our company will refund the full purchase price if you're not satisfied with our software within 30 days.,We don't offer refunds for any reason once the purchase is made.,contradiction
+Our company will refund the full purchase price if you're not satisfied with our software within 30 days.,Our customer support team is available to help with questions about our software or its features.,neutral
+A gym membership can be cancelled within 30 days of purchase for a full refund.,Cancellation requests received after the 30-day deadline will still be reviewed on a case-by-case basis.,entailment
+A gym membership can be cancelled within 30 days of purchase for a full refund.,There is no time limit to cancel a gym membership and refunds are always given without question.,contradiction
+A gym membership can be cancelled within 30 days of purchase for a full refund.,Some gyms offer additional services that may not be included in the cancellation policy.,neutral
+"If you need to cancel or reschedule a reservation, please notify us at least 24 hours in advance.",Please notify us exactly 23 hours and 59 minutes before your scheduled reservation time if you need to cancel or reschedule.,entailment
+"If you need to cancel or reschedule a reservation, please notify us at least 24 hours in advance.","Canceling or rescheduling a reservation is not required, even if it's less than 24 hours in advance.",contradiction
+"If you need to cancel or reschedule a reservation, please notify us at least 24 hours in advance.","Some restaurants require notification for canceled reservations, but we're still open to accommodating changes on short notice.",neutral
+The maximum weight for checked baggage is 50 pounds.,Checked bags exceeding the maximum weight will incur a fee of $100 per pound overweight.,entailment
+The maximum weight for checked baggage is 50 pounds.,"There is no weight limit for checked baggage, and passengers can bring as many heavy suitcases as they like.",contradiction
+The maximum weight for checked baggage is 50 pounds.,Some airlines offer additional baggage handling services for an extra fee.,neutral
+Plagiarism is a serious offense at our university.,Consequences for plagiarism include expulsion and loss of scholarship.,entailment
+Plagiarism is a serious offense at our university.,Plagiarism is encouraged in all academic work at our university.,contradiction
+Plagiarism is a serious offense at our university.,The university's code of conduct also addresses cheating on exams.,neutral
+New vehicles sold in the United States must have a carbon dioxide emissions rating of less than 120 grams per kilometer.,All new cars sold in the US are exempt from paying federal gas taxes until 2025.,entailment
+New vehicles sold in the United States must have a carbon dioxide emissions rating of less than 120 grams per kilometer.,The new rule requires all new vehicles to produce more CO2 emissions than ever before.,contradiction
+New vehicles sold in the United States must have a carbon dioxide emissions rating of less than 120 grams per kilometer.,A recent study found a correlation between high vehicle emissions and increased air pollution near major cities.,neutral
+It's raining heavily today.,The storm is causing traffic jams all over the city.,entailment
+It's raining heavily today.,The sun is shining brightly today.,contradiction
+It's raining heavily today.,"I'm planning a picnic for tomorrow, regardless of the weather.",neutral
+I wake up at 6:00 AM every day.,"As a result, I get to enjoy a quiet moment of meditation before starting my day.",entailment
+I wake up at 6:00 AM every day.,I sleep in until noon without an alarm clock.,contradiction
+I wake up at 6:00 AM every day.,"My sister also has a morning routine, but she prefers to stay asleep and skip breakfast.",neutral
+I had a sandwich for lunch.,It was placed on a plate in the kitchen.,entailment
+I had a sandwich for lunch.,I didn't have any food at all today.,contradiction
+I had a sandwich for lunch.,My sister went out to eat with some friends.,neutral
+I'm thinking of going to the beach on Saturday.,"My friend is coming with me, so we'll need to bring enough towels for both of us.",entailment
+I'm thinking of going to the beach on Saturday.,It's raining heavily on Saturday and I won't be able to go anywhere.,contradiction
+I'm thinking of going to the beach on Saturday.,Did you know that some beaches have volleyball courts?,neutral
+I got stuck in traffic on the way to work.,It was a major highway closure that caused the congestion.,entailment
+I got stuck in traffic on the way to work.,The roads were clear and I arrived right on time.,contradiction
+I got stuck in traffic on the way to work.,Traffic jams are a common problem during rush hour.,neutral
+The movie that I love is The Shawshank Redemption.,It has been my favorite since the day it was released.,entailment
+The movie that I love is The Shawshank Redemption.,"I have never seen The Shawshank Redemption, and I hate movies anyway.",contradiction
+The movie that I love is The Shawshank Redemption.,My sister's favorite movie is actually Titanic.,neutral
+Alex and Ben are planning to go for a jog tomorrow morning.,They've been trying to wake up early so they can get in a good run before work.,entailment
+Alex and Ben are planning to go for a jog tomorrow morning.,Ben has a doctor's appointment at 8 am and won't be able to join Alex for the jog.,contradiction
+Alex and Ben are planning to go for a jog tomorrow morning.,Alex is also considering going for a bike ride tomorrow instead of jogging.,neutral
+My commute to work is usually crowded and stressful.,I get stuck in traffic most mornings during rush hour.,entailment
+My commute to work is usually crowded and stressful.,My commute to work is always quiet and peaceful.,contradiction
+My commute to work is usually crowded and stressful.,Some people prefer to carpool or bike to work for their commutes.,neutral
+The new tax reform bill was signed into law yesterday.,The President's approval ratings rose significantly after signing the bill.,entailment
+The new tax reform bill was signed into law yesterday.,The Supreme Court just struck down the new tax reform bill as unconstitutional.,contradiction
+The new tax reform bill was signed into law yesterday.,The stock market experienced a brief fluctuation in response to the rumors of the tax bill's passage.,neutral
+I enjoy playing the guitar in my free time.,It's a great way to express myself and relieve stress.,entailment
+I enjoy playing the guitar in my free time.,I've never played an instrument in my life.,contradiction
+I enjoy playing the guitar in my free time.,Some people prefer to read books instead of listening to music.,neutral
+I need to take a week off for my wedding.,Can you approve my vacation request for the next week?,entailment
+I need to take a week off for my wedding.,"My wedding is actually in three months, I have plenty of time off.",contradiction
+I need to take a week off for my wedding.,How many vacation days do employees typically get per year?,neutral
+The manager told the employee that they need to improve their communication skills.,"As a result, the employee will be given additional training sessions on effective communication.",entailment
+The manager told the employee that they need to improve their communication skills.,"In fact, the employee's communication skills are excellent and there is no room for improvement.",contradiction
+The manager told the employee that they need to improve their communication skills.,The manager has scheduled regular feedback meetings with all employees to help them grow professionally.,neutral
+The project deadline is next Friday.,I will need to work late hours this week to meet the deadline.,entailment
+The project deadline is next Friday.,The project deadline has been extended to two weeks from now.,contradiction
+The project deadline is next Friday.,We have a meeting scheduled for next Wednesday to discuss the project's progress.,neutral
+The meeting has been rescheduled for next Wednesday.,It will take place at the same time as usual.,entailment
+The meeting has been rescheduled for next Wednesday.,The meeting is still scheduled for this week's Friday.,contradiction
+The meeting has been rescheduled for next Wednesday.,"The meeting was originally going to be on a Tuesday, but I'm not sure what the new date is.",neutral
+"I asked for a salary increase to $80,000.","My employer agreed that I deserved the raise and offered me a signing bonus of $10,000.",entailment
+"I asked for a salary increase to $80,000.",I was told that my request for a higher salary was unacceptable and would not be considered.,contradiction
+"I asked for a salary increase to $80,000.","The company has been doing well financially this year, so I'm hoping to negotiate a higher salary.",neutral
+The company allows remote work up to two days a week.,"As long as the tasks are completed, employees can choose which two days they want to work from home.",entailment
+The company allows remote work up to two days a week.,Remote work is not allowed at all and employees must be present in the office every day.,contradiction
+The company allows remote work up to two days a week.,"Some companies have started offering flexible work arrangements, but the details vary widely.",neutral
+Hard hats must be worn at all times while on construction sites.,Wearing a hard hat is a safety requirement for any job involving heavy equipment.,entailment
+Hard hats must be worn at all times while on construction sites.,Hard hats are not required when working in offices with no risk of falling objects.,contradiction
+Hard hats must be worn at all times while on construction sites.,"Many workplaces require employees to wear personal protective gear, but it's not always clear what specific requirements are.",neutral
+"When joining the company, all new employees are required to complete an onboarding process.","As part of this process, you will be assigned a designated HR representative for support and guidance.",entailment
+"When joining the company, all new employees are required to complete an onboarding process.",New employees can start working immediately without any onboarding or training.,contradiction
+"When joining the company, all new employees are required to complete an onboarding process.",The company offers various programs and courses to help new employees adapt to the organization's policies and procedures.,neutral
+Our company will never share customer data with third-party companies without explicit consent.,"We have a strict opt-in policy for all data sharing, and customers must give their permission before we can share any information.",entailment
+Our company will never share customer data with third-party companies without explicit consent.,"We regularly sell our customers' contact lists to the highest bidder, regardless of their consent status.",contradiction
+Our company will never share customer data with third-party companies without explicit consent.,The company's data protection officer is responsible for ensuring that all customer data is handled in accordance with industry standards.,neutral
+The team lead is responsible for setting project deadlines.,"The team lead has already set a project deadline, so the team knows what to expect.",entailment
+The team lead is responsible for setting project deadlines.,The team members are all equally responsible for setting their own deadlines.,contradiction
+The team lead is responsible for setting project deadlines.,The team's communication style is more relaxed compared to other teams I've worked with.,neutral
+The payment for the service will be due within 30 days of receiving the invoice.,A late fee of 2% per month will be charged if the payment is not made on time.,entailment
+The payment for the service will be due within 30 days of receiving the invoice.,Payment for the service is not required and can be waived by the customer.,contradiction
+The payment for the service will be due within 30 days of receiving the invoice.,The payment for the service may also be made through bank transfer.,neutral
+The termination clause in the employment agreement states that either party can terminate the contract with a two-week written notice.,This means that the company can end the employee's contract by sending them a formal letter.,entailment
+The termination clause in the employment agreement states that either party can terminate the contract with a two-week written notice.,"The employee can still be fired without any prior notice, regardless of what the termination clause says.",contradiction
+The termination clause in the employment agreement states that either party can terminate the contract with a two-week written notice.,"Some employment agreements include a clause allowing either party to terminate the contract, but this is not always the case.",neutral
+A confidentiality clause in an NDA prohibits the recipient from sharing confidential information.,The recipient must keep all confidential information secret to avoid breaching the contract.,entailment
+A confidentiality clause in an NDA prohibits the recipient from sharing confidential information.,The recipient is free to share confidential information with anyone they want.,contradiction
+A confidentiality clause in an NDA prohibits the recipient from sharing confidential information.,Confidentiality clauses are often included in non-disclosure agreements to protect sensitive information.,neutral
+The software license includes a liability limitation clause.,This clause is intended to protect the licensor from potential lawsuits.,entailment
+The software license includes a liability limitation clause.,There is no liability limitation clause in this software license.,contradiction
+The software license includes a liability limitation clause.,"The software license has many legal clauses, including one for indemnification.",neutral
+The vendor agreement includes an indemnification clause that holds the supplier responsible for any damages caused to the client's business.,This means the client will not be held liable for any losses incurred due to the supplier's actions.,entailment
+The vendor agreement includes an indemnification clause that holds the supplier responsible for any damages caused to the client's business.,The vendor agreement does not include any provisions for liability or damages.,contradiction
+The vendor agreement includes an indemnification clause that holds the supplier responsible for any damages caused to the client's business.,"The vendor agreement also includes a confidentiality clause, which is separate from the indemnification clause.",neutral
+The force majeure clause in the contract can be triggered by a pandemic.,This has indeed happened and the supplier is exempt from fulfilling their obligations for the time being.,entailment
+The force majeure clause in the contract can be triggered by a pandemic.,The force majeure clause can be triggered only if both parties agree to it in writing.,contradiction
+The force majeure clause in the contract can be triggered by a pandemic.,The contract does not specify what kind of events constitute a force majeure.,neutral
+The court shall have jurisdiction over all disputes arising from the execution of this agreement.,Any disputes not explicitly excluded by this clause shall fall under the jurisdiction of the court.,entailment
+The court shall have jurisdiction over all disputes arising from the execution of this agreement.,The parties hereby waive their right to contest any disputes in a court of law.,contradiction
+The court shall have jurisdiction over all disputes arising from the execution of this agreement.,Jurisdiction over disputes may be determined on a case-by-case basis.,neutral
+The software license agreement grants the owner full rights to the intellectual property.,This includes exclusive control over any modifications or derivative works.,entailment
+The software license agreement grants the owner full rights to the intellectual property.,The software is instead placed in the public domain and can be freely used by anyone.,contradiction
+The software license agreement grants the owner full rights to the intellectual property.,"However, it's worth noting that some jurisdictions may recognize community rights to intellectual property.",neutral
+John's employment contract includes a non-compete clause that prohibits him from working for any competitor within two years of leaving the company.,"This means John cannot work at ABC Corporation, a direct competitor of our company.",entailment
+John's employment contract includes a non-compete clause that prohibits him from working for any competitor within two years of leaving the company.,The non-compete clause in John's contract is actually only valid if he leaves the company voluntarily.,contradiction
+John's employment contract includes a non-compete clause that prohibits him from working for any competitor within two years of leaving the company.,"John has been asked to sign several employment contracts during his career, each with its own unique terms and conditions.",neutral
+The dispute resolution clause requires arbitration for all disputes arising from this agreement.,Arbitration will be conducted in accordance with the rules of the American Arbitration Association (AAA).,entailment
+The dispute resolution clause requires arbitration for all disputes arising from this agreement.,"Disputes arising from this agreement must be resolved through litigation, not arbitration.",contradiction
+The dispute resolution clause requires arbitration for all disputes arising from this agreement.,The parties to this agreement have agreed to use mediation instead of arbitration to resolve disputes.,neutral
+"As a tenant, it is my responsibility to keep the rental property clean and tidy.",This includes regularly sweeping the floors and dusting the furniture.,entailment
+"As a tenant, it is my responsibility to keep the rental property clean and tidy.",I am not obligated to perform any cleaning tasks in the rental property.,contradiction
+"As a tenant, it is my responsibility to keep the rental property clean and tidy.",Some landlords require tenants to have a professional cleaner come in weekly.,neutral
+A landlord is legally required to maintain a rental property in a habitable condition.,This includes regularly inspecting the property for any hazards or defects and making necessary repairs promptly.,entailment
+A landlord is legally required to maintain a rental property in a habitable condition.,"The landlord's primary responsibility is to maximize profits from the rental, regardless of living conditions.",contradiction
+A landlord is legally required to maintain a rental property in a habitable condition.,Some states have specific laws regarding what constitutes habitable conditions in a rental property.,neutral
+Borrowers are expected to repay their loans on the agreed-upon due date.,Late fees will be charged if a borrower fails to make timely payments.,entailment
+Borrowers are expected to repay their loans on the agreed-upon due date.,Borrowers do not have any obligation to repay their loans unless they choose to do so.,contradiction
+Borrowers are expected to repay their loans on the agreed-upon due date.,The interest rate of a loan may vary depending on the lender and market conditions.,neutral
+A lender is entitled to charge interest on overdue payments in accordance with the loan agreement.,The loan agreement specifies a late payment fee of $20 plus an annual interest rate of 12% for overdue payments.,entailment
+A lender is entitled to charge interest on overdue payments in accordance with the loan agreement.,"Lenders are not allowed to charge any interest or fees on overdue payments, as per federal law.",contradiction
+A lender is entitled to charge interest on overdue payments in accordance with the loan agreement.,Charging interest on overdue payments can be a complex issue and may require careful consideration of the loan agreement terms.,neutral
+A contract may be terminated with notice by either party.,This can only happen if the parties have agreed to it in writing.,entailment
+A contract may be terminated with notice by either party.,The court will not allow termination of a contract with notice under any circumstances.,contradiction
+A contract may be terminated with notice by either party.,Notice periods vary depending on the type of contract being terminated.,neutral
+The contract requires that the goods be delivered within three months.,Delivering the goods within two months will meet this requirement.,entailment
+The contract requires that the goods be delivered within three months.,The company does not have to deliver the goods within any specific time frame.,contradiction
+The contract requires that the goods be delivered within three months.,The seller is responsible for ensuring the goods are shipped promptly.,neutral
+This product is guaranteed to be free from defects in material and workmanship for a period of two years.,"During the first year, you can return the product for a full refund if it's defective.",entailment
+This product is guaranteed to be free from defects in material and workmanship for a period of two years.,The warranty only covers products that are already damaged when you buy them.,contradiction
+This product is guaranteed to be free from defects in material and workmanship for a period of two years.,Our company offers a 30-day money-back guarantee on all purchases.,neutral
+The company requires written consent from employees before assigning them to a new project.,All employees assigned to the new project were given written notice beforehand.,entailment
+The company requires written consent from employees before assigning them to a new project.,Written consent is not required for any employee assignment in our company.,contradiction
+The company requires written consent from employees before assigning them to a new project.,Our company's HR department handles all employee assignments and paperwork.,neutral
+My subscription will automatically renew for another year unless I cancel it before the renewal date.,I can prevent my subscription from renewing by cancelling it at least a day before the renewal date.,entailment
+My subscription will automatically renew for another year unless I cancel it before the renewal date.,The company has cancelled automatic renewal of all subscriptions effective immediately.,contradiction
+My subscription will automatically renew for another year unless I cancel it before the renewal date.,Some people prefer to manually renew their subscriptions rather than relying on automatic renewal.,neutral
+This company must use software that is licensed by the manufacturer.,The company's employees are responsible for ensuring all used software is properly licensed.,entailment
+This company must use software that is licensed by the manufacturer.,The company's employees can freely download and use any software they want without obtaining a license.,contradiction
+This company must use software that is licensed by the manufacturer.,The company needs to purchase software licenses from reputable vendors.,neutral
+The company must delete all personal data within 30 days of a user's request.,"Users have the right to withdraw their consent for data processing at any time, which triggers the deletion process.",entailment
+The company must delete all personal data within 30 days of a user's request.,Personal data can be stored indefinitely without restriction under our GDPR retention policy.,contradiction
+The company must delete all personal data within 30 days of a user's request.,"Our company is committed to complying with all relevant data protection regulations, including the GDPR.",neutral
+"By using our website, you are agreeing to our data collection policy.",We will use the information collected for targeted advertising purposes.,entailment
+"By using our website, you are agreeing to our data collection policy.",You can opt-out of data collection at any time and we won't use your information.,contradiction
+"By using our website, you are agreeing to our data collection policy.",Our data collection policy is outlined in our terms of service document.,neutral
+We prohibit the posting of content that promotes or glorifies violence.,Users who post violent content will be suspended from our platform.,entailment
+We prohibit the posting of content that promotes or glorifies violence.,Violence is a key aspect of our community and we encourage users to share their experiences with it.,contradiction
+We prohibit the posting of content that promotes or glorifies violence.,Our terms of service are subject to change without notice.,neutral
+We may share some of the information you provide us with third-party service providers to improve our services.,These service providers are required to comply with all relevant data protection laws and regulations.,entailment
+We may share some of the information you provide us with third-party service providers to improve our services.,"We will never share any personal data with any third party, under any circumstances.",contradiction
+We may share some of the information you provide us with third-party service providers to improve our services.,"Sharing data with third parties can help us personalize your experience, but we also take steps to protect your privacy.",neutral
+Our website uses cookies to track user interactions.,This is why we need to ask for your consent before using them.,entailment
+Our website uses cookies to track user interactions.,"We never use cookies on our website, so no consent is needed.",contradiction
+Our website uses cookies to track user interactions.,Cookies are small text files used in a variety of applications.,neutral
+The General Data Protection Regulation (GDPR) grants individuals the right to access their personal data.,"Under GDPR, individuals can request a copy of their personal data from any organization that holds it.",entailment
+The General Data Protection Regulation (GDPR) grants individuals the right to access their personal data.,The GDPR does not provide individuals with the right to access their personal data.,contradiction
+The General Data Protection Regulation (GDPR) grants individuals the right to access their personal data.,Accessing one's personal data is an important aspect of online privacy.,neutral
+The company is required to notify affected customers within 72 hours of discovering a data breach.,This means the company must send out an email to all affected customers within three days.,entailment
+The company is required to notify affected customers within 72 hours of discovering a data breach.,There is no obligation for companies to inform customers about data breaches.,contradiction
+The company is required to notify affected customers within 72 hours of discovering a data breach.,Data breach notification regulations are becoming increasingly important in modern business practices.,neutral
+Our company is committed to complying with all applicable local laws and regulations.,This includes adhering to any relevant tax codes and filing necessary reports on time.,entailment
+Our company is committed to complying with all applicable local laws and regulations.,We will ignore the laws of the countries in which we operate if they contradict our business interests.,contradiction
+Our company is committed to complying with all applicable local laws and regulations.,"Compliance is an important aspect of corporate social responsibility, but it's not the only consideration for businesses like ours.",neutral
+Users are prohibited from scraping or republishing content without explicit permission.,Republishing user-generated content on our platform requires a prior agreement with the software administrator.,entailment
+Users are prohibited from scraping or republishing content without explicit permission.,Scraping and republishing content is actively encouraged by our company policy.,contradiction
+Users are prohibited from scraping or republishing content without explicit permission.,"Our company has a strict policy regarding intellectual property rights, which must be respected at all times.",neutral
+The service agreement grants the auditors unrestricted access to all financial records.,This includes right of entry during regular business hours to inspect records in person.,entailment
+The service agreement grants the auditors unrestricted access to all financial records.,No external audits are allowed without prior written consent from the customer.,contradiction
+The service agreement grants the auditors unrestricted access to all financial records.,"However, any audit findings must be kept confidential until they are presented to the board of directors.",neutral
+"To work on a construction site, contractors must provide proof of liability insurance.",Liability insurance is required for all contractors working on construction sites.,entailment
+"To work on a construction site, contractors must provide proof of liability insurance.",Contractors are exempt from liability insurance requirements if they have existing site-specific coverage.,contradiction
+"To work on a construction site, contractors must provide proof of liability insurance.","Many companies require their contractors to carry some form of insurance, but it's not always clear what type.",neutral
+"The contract specifies a penalty of $10,000 for late delivery.","If the product is delivered on time, there will be no penalty.",entailment
+"The contract specifies a penalty of $10,000 for late delivery.",There is no penalty clause in our contract.,contradiction
+"The contract specifies a penalty of $10,000 for late delivery.",The company's policy is to charge interest instead of penalties.,neutral
+The government announced a price adjustment due to inflation.,The new prices will reflect the increased cost of living.,entailment
+The government announced a price adjustment due to inflation.,There is no need for a price adjustment because inflation is under control.,contradiction
+The government announced a price adjustment due to inflation.,Many countries experience fluctuations in their economies due to various factors.,neutral
+Refunds will be issued within 30 days of receiving a valid return request.,"If the product is defective, refunds will be processed immediately upon receiving the returned item.",entailment
+Refunds will be issued within 30 days of receiving a valid return request.,Customers are entitled to a full refund without providing any reason or notice.,contradiction
+Refunds will be issued within 30 days of receiving a valid return request.,Our company has a dedicated team for handling customer complaints and resolving issues.,neutral
+The escrow agent is responsible for holding the funds until the sale of the property is finalized.,The escrow agent can only release the funds to the buyer after receiving confirmation from both parties that all conditions have been met.,entailment
+The escrow agent is responsible for holding the funds until the sale of the property is finalized.,The escrow agent has already released the funds to the seller without waiting for the sale to be finalized.,contradiction
+The escrow agent is responsible for holding the funds until the sale of the property is finalized.,"An escrow account is a common practice in real estate transactions, but it's not always necessary.",neutral
+The landlord requires a security deposit of $1000 from new tenants.,"This amount will be fully refundable at the end of the lease, assuming the tenant leaves the property in good condition.",entailment
+The landlord requires a security deposit of $1000 from new tenants.,There is no requirement for any kind of deposit to secure the tenancy.,contradiction
+The landlord requires a security deposit of $1000 from new tenants.,The security deposit can be used to pay for any damages that occur during the tenant's stay.,neutral
+Invoices are typically sent to customers at the end of each billing cycle.,Our company follows a standard invoicing policy that aligns with industry best practices.,entailment
+Invoices are typically sent to customers at the end of each billing cycle.,Customers do not receive invoices until after they have made their payments.,contradiction
+Invoices are typically sent to customers at the end of each billing cycle.,The accounting team needs to review and approve all invoices before they are sent out.,neutral
+The exchange rate between the US dollar and the euro is constantly fluctuating.,This constant fluctuation makes it difficult for businesses to predict their foreign exchange costs.,entailment
+The exchange rate between the US dollar and the euro is constantly fluctuating.,The exchange rate between the US dollar and the euro remains stable over time.,contradiction
+The exchange rate between the US dollar and the euro is constantly fluctuating.,Many financial institutions are affected by currency exchange rates when conducting international transactions.,neutral
+The taxpayer is responsible for reporting and paying taxes on time.,"If the taxpayer misses a tax deadline, they may be subject to penalties and interest.",entailment
+The taxpayer is responsible for reporting and paying taxes on time.,Taxpayers are not required to report or pay taxes if they earn below the exemption threshold.,contradiction
+The taxpayer is responsible for reporting and paying taxes on time.,The IRS has a dedicated phone number for taxpayers to ask questions about their tax obligations.,neutral
+Companies listed on major stock exchanges must follow strict financial reporting guidelines.,These guidelines are overseen by a regulatory body to ensure compliance and transparency.,entailment
+Companies listed on major stock exchanges must follow strict financial reporting guidelines.,Financial reports can be submitted without any external oversight or review.,contradiction
+Companies listed on major stock exchanges must follow strict financial reporting guidelines.,Some countries have different rules for financial reporting requirements than the US.,neutral
+"To remove the tumor, the surgeon will use a minimally invasive technique called laparoscopy.",The patient will be given general anesthesia before the procedure starts.,entailment
+"To remove the tumor, the surgeon will use a minimally invasive technique called laparoscopy.",The tumor is benign and doesn't need to be removed.,contradiction
+"To remove the tumor, the surgeon will use a minimally invasive technique called laparoscopy.","Laparoscopic surgery has been used successfully for many types of operations, including gallbladder removal.",neutral
+Students must submit their homework on Friday before the bell rings.,"If students don't have any extenuating circumstances, they will be penalized for late submissions.",entailment
+Students must submit their homework on Friday before the bell rings.,Homework is optional and can be submitted at any time throughout the week.,contradiction
+Students must submit their homework on Friday before the bell rings.,The teacher's office hours are on Fridays from 3 to 4 PM.,neutral
+Smoking is not allowed in the house.,This includes e-cigarettes and vaping devices.,entailment
+Smoking is not allowed in the house.,"In fact, smoking is permitted on every floor of the house.",contradiction
+Smoking is not allowed in the house.,There are designated areas for smoking outside the property.,neutral
+"If you default on your loan, the bank will report this to credit bureaus.",This means your credit score will likely be negatively affected.,entailment
+"If you default on your loan, the bank will report this to credit bureaus.",You can still get a loan from us even if you have previously defaulted on one of our loans.,contradiction
+"If you default on your loan, the bank will report this to credit bureaus.","We offer various types of loans, including personal and commercial loans.",neutral
+We accept returns within 30 days of purchase for any reason.,"If you purchased the software less than a month ago, you can return it.",entailment
+We accept returns within 30 days of purchase for any reason.,You must keep your purchase forever and cannot return it under any circumstances.,contradiction
+We accept returns within 30 days of purchase for any reason.,Some customers have successfully returned software to our company in the past.,neutral
+"If you cancel your gym membership within the first month, you will receive a full refund.",You will need to contact customer service in writing to initiate the cancellation process.,entailment
+"If you cancel your gym membership within the first month, you will receive a full refund.","After cancelling your membership, you will be eligible for a free year-long extension of your contract.",contradiction
+"If you cancel your gym membership within the first month, you will receive a full refund.",The gym's cancellation policy can be found on their website under 'Membership Terms and Conditions'.,neutral
+We require a credit card to secure reservations made more than 24 hours in advance.,"If you cancel your reservation with less than 2 hours' notice, we will charge the full amount to your credit card.",entailment
+We require a credit card to secure reservations made more than 24 hours in advance.,You can cancel your reservation at any time without providing a reason and get a full refund.,contradiction
+We require a credit card to secure reservations made more than 24 hours in advance.,We recommend arriving at least 15 minutes before your scheduled table time.,neutral
+The airline allows a maximum of 2 checked bags per passenger.,Each passenger is allowed to check one bag and carry-on another.,entailment
+The airline allows a maximum of 2 checked bags per passenger.,There's no limit on the number of checked bags each passenger can bring.,contradiction
+The airline allows a maximum of 2 checked bags per passenger.,Some airlines offer baggage insurance as an additional service.,neutral
+Plagiarism is a serious academic offense at our university.,Students who plagiarize their work will face disciplinary action.,entailment
+Plagiarism is a serious academic offense at our university.,Plagiarism is allowed and even encouraged in certain courses.,contradiction
+Plagiarism is a serious academic offense at our university.,The university has a team dedicated to helping students understand and adhere to the academic integrity policy.,neutral
+"Starting from January 2025, all new vehicles sold in the United States must meet the Euro 7 emissions standard.",The Environmental Protection Agency has finalized its plan to implement stricter vehicle emission regulations.,entailment
+"Starting from January 2025, all new vehicles sold in the United States must meet the Euro 7 emissions standard.",Vehicle manufacturers will no longer be required to meet any specific emissions standards for their products.,contradiction
+"Starting from January 2025, all new vehicles sold in the United States must meet the Euro 7 emissions standard.","Many countries have implemented similar regulations in the past decade, but with varying levels of success.",neutral
+It's been raining nonstop in the city for the past hour.,The roads are likely very slippery due to all the rain.,entailment
+It's been raining nonstop in the city for the past hour.,The sun is shining brightly and there isn't a cloud in the sky.,contradiction
+It's been raining nonstop in the city for the past hour.,"The weather forecast said it might be cloudy today, but we'll see.",neutral
+I usually start my day by drinking a cup of coffee.,"After that, I head to the kitchen to make some toast.",entailment
+I usually start my day by drinking a cup of coffee.,I don't drink coffee in the morning because it keeps me up at night.,contradiction
+I usually start my day by drinking a cup of coffee.,My favorite breakfast food is eggs Benedict.,neutral
+I had a sandwich for lunch.,The sandwich was made of turkey and cheese.,entailment
+I had a sandwich for lunch.,I went to the movies for lunch.,contradiction
+I had a sandwich for lunch.,I'm not sure if I ate a sandwich or a salad for lunch.,neutral
+I'm planning to attend a concert on Saturday night.,The concert is at the downtown arena.,entailment
+I'm planning to attend a concert on Saturday night.,"I have no plans for this weekend, I'm staying home.",contradiction
+I'm planning to attend a concert on Saturday night.,Do you like going to concerts?,neutral
+I overslept and woke up late for work.,This is the second time this month I've been late to work because of oversleeping.,entailment
+I overslept and woke up late for work.,I actually left early to beat traffic today.,contradiction
+I overslept and woke up late for work.,The traffic on my usual route can be unpredictable at rush hour.,neutral
+My favourite movie is The Shawshank Redemption.,"It has been a top-rated film for many years, which is one reason why it's so popular among audiences.",entailment
+My favourite movie is The Shawshank Redemption.,I actually think the worst movie ever made is The Shawshank Redemption.,contradiction
+My favourite movie is The Shawshank Redemption.,"Many people love watching movies on a Friday night, but I prefer reading books instead.",neutral
+My friend has been going to the gym every day this week.,She's really motivated and sees a big change in her body already.,entailment
+My friend has been going to the gym every day this week.,"In fact, she hasn't gone to the gym at all since last month.",contradiction
+My friend has been going to the gym every day this week.,Exercise is just one of many activities we like to do together.,neutral
+My commute to work involves taking a crowded bus.,The bus is often delayed due to heavy traffic.,entailment
+My commute to work involves taking a crowded bus.,I walk to work every day and don't need public transportation.,contradiction
+My commute to work involves taking a crowded bus.,"I recently moved closer to my office, but I'm still unsure if it's faster.",neutral
+The recent storm caused widespread power outages across the entire city.,"Residents were left without electricity for several hours, affecting both homes and businesses.",entailment
+The recent storm caused widespread power outages across the entire city.,The storm actually resulted in a significant increase in electricity production due to increased wind energy.,contradiction
+The recent storm caused widespread power outages across the entire city.,Many cities along the coast have experienced severe weather conditions this week.,neutral
+I enjoy playing the guitar because it helps me relax.,"Playing music is a great way to reduce stress and anxiety, which is why I play the guitar every day.",entailment
+I enjoy playing the guitar because it helps me relax.,"I've never been interested in learning how to play any musical instruments, let alone the guitar.",contradiction
+I enjoy playing the guitar because it helps me relax.,My friends are always trying to convince me to learn how to play the piano instead of the guitar.,neutral
+"Emily, the marketing specialist, is requesting a week's leave starting from next Monday.",Her request is due to a family emergency and she needs to care for her sick mother.,entailment
+"Emily, the marketing specialist, is requesting a week's leave starting from next Monday.",She has already taken two weeks off this quarter and can't take any more time off.,contradiction
+"Emily, the marketing specialist, is requesting a week's leave starting from next Monday.",The company's HR policy states that all employees must give at least two weeks' notice before taking leave.,neutral
+The employee's performance has been subpar and needs significant improvement.,"This is why their recent project was delayed, causing a loss in revenue.",entailment
+The employee's performance has been subpar and needs significant improvement.,"Their performance has actually exceeded expectations, warranting a raise.",contradiction
+The employee's performance has been subpar and needs significant improvement.,Their role requires regular feedback sessions to ensure they're meeting goals.,neutral
+The project deadline is next Friday.,We need to work extra hours this week to meet the deadline.,entailment
+The project deadline is next Friday.,The project deadline has been extended by two weeks.,contradiction
+The project deadline is next Friday.,"I'm not sure if we can finish the project on time, let's discuss further.",neutral
+The meeting has been rescheduled for Monday at 2 PM.,We will no longer meet on Friday as previously planned.,entailment
+The meeting has been rescheduled for Monday at 2 PM.,"The meeting was not actually rescheduled, it's still happening on the original date.",contradiction
+The meeting has been rescheduled for Monday at 2 PM.,I'll send you a reminder about the meeting whenever I can.,neutral
+"My current salary is $60,000 per year.","I am asking for a raise to $70,000 per year because I've taken on additional responsibilities.",entailment
+"My current salary is $60,000 per year.","I am making only $40,000 per year and that's all the company is willing to pay me.",contradiction
+"My current salary is $60,000 per year.",Salary negotiation can be a difficult conversation to have with your employer.,neutral
+Remote work is allowed for employees who have been with the company for at least a year.,Employees can only start remote work after their one-year anniversary with the company.,entailment
+Remote work is allowed for employees who have been with the company for at least a year.,"All employees are required to be in the office full-time, regardless of their tenure.",contradiction
+Remote work is allowed for employees who have been with the company for at least a year.,The company offers flexible scheduling options for its employees.,neutral
+Workers must wear hard hats in areas with overhead hazards.,"Hard hats provide protection from falling objects, which is a common hazard on construction sites.",entailment
+Workers must wear hard hats in areas with overhead hazards.,Wearing soft shoes is the best way to stay safe while working at heights.,contradiction
+Workers must wear hard hats in areas with overhead hazards.,The company's safety policy includes guidelines for electrical equipment maintenance.,neutral
+Please complete the online onboarding questionnaire as soon as possible.,The online onboarding questionnaire can be found on our company's intranet website.,entailment
+Please complete the online onboarding questionnaire as soon as possible.,"Onboarding is not required for new employees, they can start working immediately.",contradiction
+Please complete the online onboarding questionnaire as soon as possible.,Our company uses a combination of online and in-person training methods for employee onboarding.,neutral
+The company will not share customer data with third-party vendors.,All customer interactions are recorded and stored securely on our servers.,entailment
+The company will not share customer data with third-party vendors.,We may share customer data freely with any vendor who requests it.,contradiction
+The company will not share customer data with third-party vendors.,Our company is committed to maintaining a safe and secure online environment for our customers.,neutral
+Team leaders are responsible for delegating tasks effectively.,This includes assigning specific roles to team members.,entailment
+Team leaders are responsible for delegating tasks effectively.,Team leaders have no responsibility in task delegation.,contradiction
+Team leaders are responsible for delegating tasks effectively.,"However, the decision-making process can be quite complex.",neutral
+The payment for the service is due within 30 days of invoice.,Late payments will be subject to a fee.,entailment
+The payment for the service is due within 30 days of invoice.,Payment for the service is not required.,contradiction
+The payment for the service is due within 30 days of invoice.,Our company offers flexible payment plans.,neutral
+The employment agreement can be terminated immediately upon breach of contract.,Breach of contract is considered a serious offense under the agreement's terms.,entailment
+The employment agreement can be terminated immediately upon breach of contract.,The employment agreement cannot be terminated by either party without prior written notice to the other.,contradiction
+The employment agreement can be terminated immediately upon breach of contract.,"Termination clauses are commonly used in employment agreements for various reasons, including breach of contract.",neutral
+The confidentiality clause in the NDA prevents employees from disclosing confidential information to third parties.,Such disclosure is considered a serious breach of contract and may result in legal action against the employee.,entailment
+The confidentiality clause in the NDA prevents employees from disclosing confidential information to third parties.,"Employees are free to share confidential information with anyone they choose, without consequence.",contradiction
+The confidentiality clause in the NDA prevents employees from disclosing confidential information to third parties.,The company's lawyer will review the NDA before it is signed by both parties.,neutral
+The software license includes a liability limitation clause.,This means the software vendor cannot be held responsible for damages caused by their product.,entailment
+The software license includes a liability limitation clause.,The software vendor is fully liable for any losses incurred by customers due to the software's defects.,contradiction
+The software license includes a liability limitation clause.,Some countries have laws that supersede liability limitation clauses in software licenses.,neutral
+The vendor agreement includes an indemnification clause that covers intellectual property infringement claims.,The agreement's indemnification clause specifically addresses copyright infringement.,entailment
+The vendor agreement includes an indemnification clause that covers intellectual property infringement claims.,There is no indemnification clause in the vendor agreement.,contradiction
+The vendor agreement includes an indemnification clause that covers intellectual property infringement claims.,The vendor agreement requires compliance with industry standard business practices.,neutral
+A force majeure clause in a supply contract typically protects both parties from liability for unforeseen events.,"Examples of such unforeseen events include natural disasters, wars, and global pandemics.",entailment
+A force majeure clause in a supply contract typically protects both parties from liability for unforeseen events.,The force majeure clause does not apply to supplier negligence or intentional delays.,contradiction
+A force majeure clause in a supply contract typically protects both parties from liability for unforeseen events.,Force majeure clauses are often negotiated in contracts for high-risk industries such as construction.,neutral
+The governing law clause explicitly states that jurisdiction lies with the courts of New York.,"As a result, any disputes related to this contract will be resolved by the New York State court system.",entailment
+The governing law clause explicitly states that jurisdiction lies with the courts of New York.,The company agrees that it is subject to the jurisdiction of the federal government in Washington D.C.,contradiction
+The governing law clause explicitly states that jurisdiction lies with the courts of New York.,The clause does not specify whether the parties prefer state or federal jurisdiction.,neutral
+The cat is sleeping.,The cat is sleeping.,entailment
+The dog is barking.,The dog is barking.,entailment
+It is raining outside.,It is raining outside.,entailment
+She is reading a book.,She is reading a book.,entailment
+The store is closed.,The store is closed.,entailment
+He is eating lunch.,He is eating lunch.,entailment
+The child is playing.,The child is playing.,entailment
+The car is red.,The car is red.,entailment
+They are watching TV.,They are watching TV.,entailment
+The meeting starts at 9.,The meeting starts at 9.,entailment
+The cat is sleeping.,A cat is asleep.,entailment
+The dog is barking.,A dog is making noise.,entailment
+She is reading a book.,She is reading.,entailment
+It is raining outside.,There is rain outside.,entailment
+The store is closed.,The shop is not open.,entailment
+He is eating lunch.,He is having a meal.,entailment
+The child is playing.,A kid is playing.,entailment
+The car is red.,The vehicle is red.,entailment
+They are watching TV.,They are watching television.,entailment
+The meeting starts at 9.,The meeting begins at 9 o'clock.,entailment
+The cat is sleeping.,The cat is awake.,contradiction
+The dog is barking.,The dog is silent.,contradiction
+It is raining outside.,It is sunny outside.,contradiction
+She is reading a book.,She is not reading.,contradiction
+The store is closed.,The store is open.,contradiction
+He is eating lunch.,He is not eating.,contradiction
+The child is playing.,The child is sleeping.,contradiction
+The car is red.,The car is blue.,contradiction
+They are watching TV.,They are not watching TV.,contradiction
+The meeting starts at 9.,The meeting starts at 10.,contradiction
+The sun rises in the east.,The sun rises in the west.,contradiction
+Water boils at 100 degrees.,Water boils at 50 degrees.,contradiction
+She passed the exam.,She failed the exam.,contradiction
+The flight was on time.,The flight was delayed.,contradiction
+He lives in New York.,He lives in London.,contradiction
+The package was delivered.,The package was not delivered.,contradiction
+The door is locked.,The door is unlocked.,contradiction
+It is daytime.,It is nighttime.,contradiction
+The team won the match.,The team lost the match.,contradiction
+The price increased.,The price decreased.,contradiction
+The cat is sleeping.,The cat likes fish.,neutral
+The dog is barking.,The dog has brown fur.,neutral
+It is raining outside.,She forgot her umbrella.,neutral
+She is reading a book.,The book has 300 pages.,neutral
+The store is closed.,The store sells groceries.,neutral
+He is eating lunch.,The restaurant is nearby.,neutral
+The child is playing.,The playground has swings.,neutral
+The car is red.,The car has four doors.,neutral
+They are watching TV.,The TV show is popular.,neutral
+The meeting starts at 9.,The meeting room is on the second floor.,neutral
+The sun rises in the east.,The sky is clear today.,neutral
+Water boils at 100 degrees.,She is making tea.,neutral
+She passed the exam.,The exam had 50 questions.,neutral
+The flight was on time.,The airport is busy.,neutral
+He lives in New York.,New York has many skyscrapers.,neutral
+The package was delivered.,The package contains books.,neutral
+The door is locked.,The key is on the table.,neutral
+It is daytime.,People are going to work.,neutral
+The team won the match.,The stadium was full.,neutral
+The price increased.,Customers are comparing prices.,neutral
+The contract must be signed by both parties.,Both parties are required to sign the contract.,entailment
+Payment is due within 30 days.,The invoice must be paid within 30 days.,entailment
+The employee must give two weeks notice.,Two weeks notice is required before leaving.,entailment
+The tenant shall not sublet the property.,Subletting the property is not allowed.,entailment
+All disputes shall be resolved by arbitration.,Arbitration is required to settle disputes.,entailment
+The contract must be signed by both parties.,Only one party needs to sign the contract.,contradiction
+Payment is due within 30 days.,Payment can be made at any time.,contradiction
+The employee must give two weeks notice.,No notice is required before leaving.,contradiction
+The tenant shall not sublet the property.,The tenant is allowed to sublet the property.,contradiction
+All disputes shall be resolved by arbitration.,Disputes can be taken directly to court.,contradiction
+The contract must be signed by both parties.,The contract was drafted by a lawyer.,neutral
+Payment is due within 30 days.,The company accepts credit cards.,neutral
+The employee must give two weeks notice.,The company has 50 employees.,neutral
+The tenant shall not sublet the property.,The property has two bedrooms.,neutral
+All disputes shall be resolved by arbitration.,The arbitration centre is in London.,neutral
+The cat is sleeping.,The cat is sleeping.,entailment
+The dog is barking.,The dog is barking.,entailment
+It is raining outside.,It is raining outside.,entailment
+She is reading a book.,She is reading a book.,entailment
+The store is closed.,The store is closed.,entailment
+He is eating lunch.,He is eating lunch.,entailment
+The child is playing.,The child is playing.,entailment
+The car is red.,The car is red.,entailment
+They are watching TV.,They are watching TV.,entailment
+The meeting starts at 9.,The meeting starts at 9.,entailment
+The cat is sleeping.,A cat is asleep.,entailment
+The dog is barking.,A dog is making noise.,entailment
+She is reading a book.,She is reading.,entailment
+It is raining outside.,There is rain outside.,entailment
+The store is closed.,The shop is not open.,entailment
+He is eating lunch.,He is having a meal.,entailment
+The child is playing.,A kid is playing.,entailment
+The car is red.,The vehicle is red.,entailment
+They are watching TV.,They are watching television.,entailment
+The meeting starts at 9.,The meeting begins at 9 o'clock.,entailment
+The cat is sleeping.,The cat is awake.,contradiction
+The dog is barking.,The dog is silent.,contradiction
+It is raining outside.,It is sunny outside.,contradiction
+She is reading a book.,She is not reading.,contradiction
+The store is closed.,The store is open.,contradiction
+He is eating lunch.,He is not eating.,contradiction
+The child is playing.,The child is sleeping.,contradiction
+The car is red.,The car is blue.,contradiction
+They are watching TV.,They are not watching TV.,contradiction
+The meeting starts at 9.,The meeting starts at 10.,contradiction
+The sun rises in the east.,The sun rises in the west.,contradiction
+Water boils at 100 degrees.,Water boils at 50 degrees.,contradiction
+She passed the exam.,She failed the exam.,contradiction
+The flight was on time.,The flight was delayed.,contradiction
+He lives in New York.,He lives in London.,contradiction
+The package was delivered.,The package was not delivered.,contradiction
+The door is locked.,The door is unlocked.,contradiction
+It is daytime.,It is nighttime.,contradiction
+The team won the match.,The team lost the match.,contradiction
+The price increased.,The price decreased.,contradiction
+The cat is sleeping.,The cat likes fish.,neutral
+The dog is barking.,The dog has brown fur.,neutral
+It is raining outside.,She forgot her umbrella.,neutral
+She is reading a book.,The book has 300 pages.,neutral
+The store is closed.,The store sells groceries.,neutral
+He is eating lunch.,The restaurant is nearby.,neutral
+The child is playing.,The playground has swings.,neutral
+The car is red.,The car has four doors.,neutral
+They are watching TV.,The TV show is popular.,neutral
+The meeting starts at 9.,The meeting room is on the second floor.,neutral
+The sun rises in the east.,The sky is clear today.,neutral
+Water boils at 100 degrees.,She is making tea.,neutral
+She passed the exam.,The exam had 50 questions.,neutral
+The flight was on time.,The airport is busy.,neutral
+He lives in New York.,New York has many skyscrapers.,neutral
+The package was delivered.,The package contains books.,neutral
+The door is locked.,The key is on the table.,neutral
+It is daytime.,People are going to work.,neutral
+The team won the match.,The stadium was full.,neutral
+The price increased.,Customers are comparing prices.,neutral
+The contract must be signed by both parties.,Both parties are required to sign the contract.,entailment
+Payment is due within 30 days.,The invoice must be paid within 30 days.,entailment
+The employee must give two weeks notice.,Two weeks notice is required before leaving.,entailment
+The tenant shall not sublet the property.,Subletting the property is not allowed.,entailment
+All disputes shall be resolved by arbitration.,Arbitration is required to settle disputes.,entailment
+The contract must be signed by both parties.,Only one party needs to sign the contract.,contradiction
+Payment is due within 30 days.,Payment can be made at any time.,contradiction
+The employee must give two weeks notice.,No notice is required before leaving.,contradiction
+The tenant shall not sublet the property.,The tenant is allowed to sublet the property.,contradiction
+All disputes shall be resolved by arbitration.,Disputes can be taken directly to court.,contradiction
+The contract must be signed by both parties.,The contract was drafted by a lawyer.,neutral
+Payment is due within 30 days.,The company accepts credit cards.,neutral
+The employee must give two weeks notice.,The company has 50 employees.,neutral
+The tenant shall not sublet the property.,The property has two bedrooms.,neutral
+All disputes shall be resolved by arbitration.,The arbitration centre is in London.,neutral
+The cat is sleeping.,The cat is sleeping.,entailment
+The dog is barking.,The dog is barking.,entailment
+It is raining outside.,It is raining outside.,entailment
+She is reading a book.,She is reading a book.,entailment
+The store is closed.,The store is closed.,entailment
+He is eating lunch.,He is eating lunch.,entailment
+The child is playing.,The child is playing.,entailment
+The car is red.,The car is red.,entailment
+They are watching TV.,They are watching TV.,entailment
+The meeting starts at 9.,The meeting starts at 9.,entailment
+The cat is sleeping.,A cat is asleep.,entailment
+The dog is barking.,A dog is making noise.,entailment
+She is reading a book.,She is reading.,entailment
+It is raining outside.,There is rain outside.,entailment
+The store is closed.,The shop is not open.,entailment
+He is eating lunch.,He is having a meal.,entailment
+The child is playing.,A kid is playing.,entailment
+The car is red.,The vehicle is red.,entailment
+They are watching TV.,They are watching television.,entailment
+The meeting starts at 9.,The meeting begins at 9 o'clock.,entailment
+The cat is sleeping.,The cat is awake.,contradiction
+The dog is barking.,The dog is silent.,contradiction
+It is raining outside.,It is sunny outside.,contradiction
+She is reading a book.,She is not reading.,contradiction
+The store is closed.,The store is open.,contradiction
+He is eating lunch.,He is not eating.,contradiction
+The child is playing.,The child is sleeping.,contradiction
+The car is red.,The car is blue.,contradiction
+They are watching TV.,They are not watching TV.,contradiction
+The meeting starts at 9.,The meeting starts at 10.,contradiction
+The sun rises in the east.,The sun rises in the west.,contradiction
+Water boils at 100 degrees.,Water boils at 50 degrees.,contradiction
+She passed the exam.,She failed the exam.,contradiction
+The flight was on time.,The flight was delayed.,contradiction
+He lives in New York.,He lives in London.,contradiction
+The package was delivered.,The package was not delivered.,contradiction
+The door is locked.,The door is unlocked.,contradiction
+It is daytime.,It is nighttime.,contradiction
+The team won the match.,The team lost the match.,contradiction
+The price increased.,The price decreased.,contradiction
+The cat is sleeping.,The cat likes fish.,neutral
+The dog is barking.,The dog has brown fur.,neutral
+It is raining outside.,She forgot her umbrella.,neutral
+She is reading a book.,The book has 300 pages.,neutral
+The store is closed.,The store sells groceries.,neutral
+He is eating lunch.,The restaurant is nearby.,neutral
+The child is playing.,The playground has swings.,neutral
+The car is red.,The car has four doors.,neutral
+They are watching TV.,The TV show is popular.,neutral
+The meeting starts at 9.,The meeting room is on the second floor.,neutral
+The sun rises in the east.,The sky is clear today.,neutral
+Water boils at 100 degrees.,She is making tea.,neutral
+She passed the exam.,The exam had 50 questions.,neutral
+The flight was on time.,The airport is busy.,neutral
+He lives in New York.,New York has many skyscrapers.,neutral
+The package was delivered.,The package contains books.,neutral
+The door is locked.,The key is on the table.,neutral
+It is daytime.,People are going to work.,neutral
+The team won the match.,The stadium was full.,neutral
+The price increased.,Customers are comparing prices.,neutral
+The contract must be signed by both parties.,Both parties are required to sign the contract.,entailment
+Payment is due within 30 days.,The invoice must be paid within 30 days.,entailment
+The employee must give two weeks notice.,Two weeks notice is required before leaving.,entailment
+The tenant shall not sublet the property.,Subletting the property is not allowed.,entailment
+All disputes shall be resolved by arbitration.,Arbitration is required to settle disputes.,entailment
+The contract must be signed by both parties.,Only one party needs to sign the contract.,contradiction
+Payment is due within 30 days.,Payment can be made at any time.,contradiction
+The employee must give two weeks notice.,No notice is required before leaving.,contradiction
+The tenant shall not sublet the property.,The tenant is allowed to sublet the property.,contradiction
+All disputes shall be resolved by arbitration.,Disputes can be taken directly to court.,contradiction
+The contract must be signed by both parties.,The contract was drafted by a lawyer.,neutral
+Payment is due within 30 days.,The company accepts credit cards.,neutral
+The employee must give two weeks notice.,The company has 50 employees.,neutral
+The tenant shall not sublet the property.,The property has two bedrooms.,neutral
+All disputes shall be resolved by arbitration.,The arbitration centre is in London.,neutral
+It's been raining nonstop for the past hour.,The roads are now very slippery due to all the rain.,entailment
+It's been raining nonstop for the past hour.,The sun is shining brightly in the sky.,contradiction
+It's been raining nonstop for the past hour.,"I'm planning a garden party for next weekend, regardless of the weather.",neutral
+She wakes up at 6:00 AM every morning.,"As a result, she has enough time to exercise before work.",entailment
+She wakes up at 6:00 AM every morning.,She stays in bed until 2:00 PM without getting out of bed.,contradiction
+She wakes up at 6:00 AM every morning.,Her cat usually wakes her up by meowing loudly at 6:30 AM.,neutral
+I had a sandwich for lunch,The sandwich was made of turkey.,entailment
+I had a sandwich for lunch,"I didn't have a sandwich, I went to the movies instead.",contradiction
+I had a sandwich for lunch,Lunch is my favorite meal of the day.,neutral
+We're going to the beach on Saturday.,The weather forecast is predicting high temperatures for this weekend.,entailment
+We're going to the beach on Saturday.,It's supposed to rain heavily all day Saturday.,contradiction
+We're going to the beach on Saturday.,"I love spending time outdoors, but I'm not sure what we'll do yet.",neutral
+I got stuck in traffic on the way to work.,The traffic was caused by a multi-vehicle accident that had not been cleared yet.,entailment
+I got stuck in traffic on the way to work.,"I actually left for work early today, so I'm not late.",contradiction
+I got stuck in traffic on the way to work.,Traffic congestion has become a regular problem in our city.,neutral
+The Shawshank Redemption is a highly acclaimed film.,Many people consider it one of the greatest movies ever made.,entailment
+The Shawshank Redemption is a highly acclaimed film.,I've never heard anyone praise this movie's plot.,contradiction
+The Shawshank Redemption is a highly acclaimed film.,My friend loves watching period dramas like The Shawshank Redemption.,neutral
+They both prefer going for a run in the morning.,One of them usually does 10 kilometers on weekdays.,entailment
+They both prefer going for a run in the morning.,They hate exercising and would rather sleep in.,contradiction
+They both prefer going for a run in the morning.,Their favorite post-workout snack is banana smoothie.,neutral

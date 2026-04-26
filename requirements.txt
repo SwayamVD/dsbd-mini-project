@@ -1,0 +1,15 @@
+# Web app (app/)
+flask>=3.0
+pdfplumber>=0.11
+pypdf>=4.0
+
+# Dataset creation (dataset_creation/)
+requests>=2.31
+
+# ML model (learning_model/)
+pandas>=2.0
+scikit-learn>=1.4
+sentence-transformers>=2.7
+joblib>=1.3
+matplotlib>=3.8
+numpy>=1.26
